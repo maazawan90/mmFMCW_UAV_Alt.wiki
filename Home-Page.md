@@ -60,7 +60,7 @@ td
 Requirement | Value | Priority | Remarks
 -- | -- | -- | --
 Max Range | >500ft | Mandatory | Landing profile
-Range Resolution | 10-30cm | Mandatory | Terrain dependent
+Range Resolution | 10-30cm | Mandatory | Better than 30cm
 Target Update Rate | 50Hz | Mandatory | Platform   velocity
 Weight on wheels feature | Desirable | Low priority | For Landing switch
 Software defined radar | Desirable | Low priority | Test bench
