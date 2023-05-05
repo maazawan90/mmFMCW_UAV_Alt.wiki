@@ -10,7 +10,7 @@ Overall, mmWave FMCW radar altimeters have proven to be highly effective and rel
 The project aims to develop a functional prototype of a full fledge mmwave Radar Altimeter for use on commercial UAVs.
 Subsequent sections will cover the operational requirements, development methodology, test and evaluation and eventually declaring the project fit for actual use. Succesful culmination of project with desired results will lead to an open resource repository with implementation of open science practices.
 # Operational Requirements
-![image](https://user-images.githubusercontent.com/18481733/236503883-a43cc690-479a-4623-ac2a-e0a336893ffc.png)
+
 # Literature Review
 Literature review encompasses exploration of potential use cases of mmWave FMCW Radars for terrain sensing and altitude measurement in UAV applications.
 Literature yields tremendous potential of automotive grade commercial off the shelf(COTS) Radar sensors for range estimation.
