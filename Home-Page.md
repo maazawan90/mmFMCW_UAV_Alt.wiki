@@ -19,7 +19,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
 
 <meta name=ProgId content=PowerPoint.Slide>
 <meta name=Generator content="Microsoft PowerPoint 15">
-<style>
+
 <!--tr
 	{mso-height-source:auto;}
 col
@@ -49,7 +49,7 @@ td
 	padding-left:9.47pt;
 	padding-right:9.47pt;}
 -->
-</style>
+
 </head>
 
 <body>
