@@ -11,6 +11,7 @@ The project aims to develop a functional prototype of a full fledged mmwave Rada
 Subsequent sections will cover the operational requirements, development methodology, test and evaluation and eventually declaring the project fit for actual use. Successful culmination of project with desired results will lead to an open resource repository with implementation of open science practices.
 # Operational Requirements
 Rationalisation of operational requirements stems from the need to keep them as close to real use cases as possible. Potential use cases are either commercial UAV or commercial aircraft. As highlighted in the previous section, one of the critical requirement is ability of radar sensor to detect the surface of earth from a certain altitude. The maximum value of this altitude defines the range of altimeter. Commercial aircraft in their landing approach can accelerate to velocities as high as 240 Kph. It is at this period in aircraft flight when the requirement of swift altitude update rate is highest. 
+
 <html xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
 xmlns="http://www.w3.org/TR/REC-html40">
 
@@ -58,11 +59,11 @@ td
 
 Requirement | Value | Priority | Remarks
 -- | -- | -- | --
-Max   Range | >500ft | Mandatory | Landing   profile
-Range   Resolution | 10-30cm | Mandatory | Terrain   dependent
-Target   Update Rate | 50Hz | Mandatory | UAV   speed
-Weight   on wheels feature | Desirable | Low   priority | For   Landing switch
-Software   defined radar | Desirable | Low priority | Test bench
+Max Range | >500ft | Mandatory | Landing profile
+Range Resolution | 10-30cm | Mandatory | Terrain dependent
+Target Update Rate | 50Hz | Mandatory | Platform   velocity
+Weight on wheels feature | Desirable | Low priority | For Landing switch
+Software defined radar | Desirable | Low priority | Test bench
 
 
 
@@ -70,6 +71,7 @@ Software   defined radar | Desirable | Low priority | Test bench
 </body>
 
 </html>
+
 
 # Literature Review
 Literature review encompasses exploration of potential use cases of mmWave FMCW Radars for terrain sensing and altitude measurement in UAV applications.
