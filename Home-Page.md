@@ -11,6 +11,66 @@ The project aims to develop a functional prototype of a full fledged mmwave Rada
 Subsequent sections will cover the operational requirements, development methodology, test and evaluation and eventually declaring the project fit for actual use. Successful culmination of project with desired results will lead to an open resource repository with implementation of open science practices.
 # Operational Requirements
 Rationalisation of operational requirements stems from the need to keep them as close to real use cases as possible. Potential use cases are either commercial UAV or commercial aircraft. As highlighted in the previous section, one of the critical requirement is ability of radar sensor to detect the surface of earth from a certain altitude. The maximum value of this altitude defines the range of altimeter. Commercial aircraft in their landing approach can accelerate to velocities as high as 240 Kph. It is at this period in aircraft flight when the requirement of swift altitude update rate is highest. 
+<html xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=PowerPoint.Slide>
+<meta name=Generator content="Microsoft PowerPoint 15">
+<style>
+<!--tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+td
+	{padding-top:1.0px;
+	padding-right:1.0px;
+	padding-left:1.0px;
+	mso-ignore:padding;
+	color:windowtext;
+	font-size:18.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Arial;
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;}
+.oa1
+	{border:1.0pt solid black;
+	text-align:center;
+	vertical-align:top;
+	padding-left:9.47pt;
+	padding-right:9.47pt;}
+-->
+</style>
+</head>
+
+<body>
+<!--StartFragment-->
+
+
+
+Requirement | Value | Priority | Remarks
+-- | -- | -- | --
+Max   Range | >500ft | Mandatory | Landing   profile
+Range   Resolution | 10-30cm | Mandatory | Terrain   dependent
+Target   Update Rate | 50Hz | Mandatory | UAV   speed
+Weight   on wheels feature | Desirable | Low   priority | For   Landing switch
+Software   defined radar | Desirable | Low priority | Test bench
+
+
+
+<!--EndFragment-->
+</body>
+
+</html>
+
 # Literature Review
 Literature review encompasses exploration of potential use cases of mmWave FMCW Radars for terrain sensing and altitude measurement in UAV applications.
 Literature yields tremendous potential of automotive grade commercial off the shelf(COTS) Radar sensors for range estimation.
