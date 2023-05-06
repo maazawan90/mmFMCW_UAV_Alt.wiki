@@ -79,7 +79,7 @@ Literature review encompasses exploration of potential use cases of mmWave FMCW 
 Literature yields tremendous potential of automotive grade commercial off the shelf(COTS) Radar sensors for range estimation.
 Famous manufacturers include Texas Instruments,Infineon, Analog Devices, NXP Semiconductors, STMicroelectronics, and Qualcomm.
 After much deliberation and thought process, Texas Instruments AWR1642 was finalised for its promising specifications and wide operating temperature range. The sensor has all the essentials to meet operational requirements cited in the relevant section.
-sDatasheet of AWR1642 is provided in the relevant sections.
+Datasheet of AWR1642 is provided in the relevant sections.
 Moreover, effort has been focused on development and implementation of a cheap, rugged and qualified product. The software programmable parameters offer reduced time to market by reducing development cycle. Besides, radar on chip architecture offers optimised performance in a small footprint. The micro strip patch antennae on the development board have a gain of 10.5 dBi. This multi-antennae solution can be exploited for angle of arrival estimation to achieve better altitude measurements against mountainous terrain.
 The following section illustrates the functional block diagram of a radar altimeter. 
 Currently, the short term goal is development of first prototype capable of taking static measurements in a lab environment.
