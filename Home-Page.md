@@ -8,6 +8,7 @@ In UAV applications, mmWave FMCW radar altimeters can be used in unison with bar
 
 
 
+
 Overall, mmWave FMCW radar altimeters have proven to be highly effective and reliable for altitude measurement in UAV applications. They can provide highly accurate and real-time altitude information, which is critical for safe and effective UAV operation.
 The project aims to develop a functional prototype of a full fledged mmwave Radar Altimeter for use on commercial UAV.
 Subsequent sections will cover the operational requirements, development methodology, test and evaluation and eventually declaring the project fit for actual use. Successful culmination of project with desired results will lead to an open resource repository with implementation of open science practices.
