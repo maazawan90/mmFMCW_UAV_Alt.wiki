@@ -9,7 +9,7 @@ In UAV applications, mmWave FMCW radar altimeters can be used in unison with bar
   <img width="600" height="400" title="Fig.1 Radar Altimeter Operation" src="https://user-images.githubusercontent.com/18481733/236612713-2250efb5-cbb2-46ee-8fae-e028f1231199.png">
 </p>
 
-<p align="center">****Fig.1 Radar Altimeter Operation</p>
+<p align="center"><b>Fig.1 Radar Altimeter Operation</p>
 
                                             
                           
