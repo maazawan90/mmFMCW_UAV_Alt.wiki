@@ -16,7 +16,7 @@ Subsequent sections will cover the operational requirements, development methodo
 Literature review encompasses exploration of potential use cases of mmWave FMCW Radars for terrain sensing and altitude measurement in UAV applications.
 Literature yields tremendous potential of automotive grade commercial off the shelf(COTS) Radar sensors for range estimation.
 Famous manufacturers include Texas Instruments,Infineon, Analog Devices, NXP Semiconductors, STMicroelectronics, and Qualcomm.
-The main goal of literature review is deliberation of following design considerations:
+The main goal of literature review is deliberation of following consideration:
 ## Operational requirements 
 Rationalisation of operational requirements stems from the need to keep them as close to real use cases as possible. Potential use cases are either commercial UAV or commercial aircraft. As highlighted in the previous section, one of the critical requirement is ability of radar sensor to detect the surface of earth from a certain altitude. The maximum value of this altitude defines the range of altimeter. Commercial aircraft in their landing approach can accelerate to velocities as high as 240 Kph. It is at this period in aircraft flight when the requirement of swift altitude update rate is highest. Hence the update rate must be a function of platform velocity. The choice of 50 Hz is motivated by velocities of most commercial UAV and aircraft. The altimeter is being developed to serve multiple roles. Besides the main role, the secondary prospect is ability to detect surface of runway with very fine resolution to report successful touchdown of aircraft on runway. This added functionality shall serve as a backup to "weight on wheels" system in the event of mechanical switch failure. 
 One of the most important aspect of careful system engineering is the ability to foresee and orchestrate valuable requirements that not only serve a means to an end but pave way for smooth project execution. This vision can be realised by opting the most optimal design philosophy to lock a waveform as a result of testing and optimisation on a test bench. The development platform chosen for the project provides generous opportunities to tune and test the FMCW waveform for the intended application by virtue of software programmable parameters. Software defined radar approach can lead to quick prototyping, choosing the FMCW waveform parameters and subsequently testing in lab and eventually in the field.
@@ -82,8 +82,6 @@ Software defined radar | Desirable | Low priority | Test bench
 </html>
 
 ## Platform Selection
-## Design philosphy
- 
 After much deliberation and thought process, Texas Instruments AWR1642 was finalised for its promising specifications and wide operating temperature range. The sensor has all the essentials to meet operational requirements cited in the relevant section.
 Datasheet of AWR1642 is provided in the relevant sections.
 Moreover, effort has been focused on development and implementation of a cheap, rugged and qualified product. The software programmable parameters offer reduced time to market by reducing development cycle. Besides, radar on chip architecture offers optimised performance in a small footprint. The micro strip patch antennae on the development board have a gain of 10.5 dBi. This multi-antennae solution can be exploited for angle of arrival estimation to achieve better altitude measurements against mountainous terrain.
@@ -91,4 +89,6 @@ The following section illustrates the functional block diagram of an FMCW radar 
 
 ![image](https://user-images.githubusercontent.com/18481733/236611757-26308b4b-2fc4-4ca3-90bd-5851a6ac2005.png)
 
-Currently, the short term goal is development of first prototype capable of taking static measurements in a lab environment.
+## Design philosphy
+ 
+
