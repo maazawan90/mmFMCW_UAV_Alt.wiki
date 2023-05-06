@@ -73,11 +73,15 @@ Software defined radar | Desirable | Low priority | Test bench
 
 </html>
 
-
 # Literature Review
 Literature review encompasses exploration of potential use cases of mmWave FMCW Radars for terrain sensing and altitude measurement in UAV applications.
 Literature yields tremendous potential of automotive grade commercial off the shelf(COTS) Radar sensors for range estimation.
 Famous manufacturers include Texas Instruments,Infineon, Analog Devices, NXP Semiconductors, STMicroelectronics, and Qualcomm.
+The main goal of literature review is deliberation of following design considerations:
+## Operational requirements 
+## Platform Selection
+## Design philosphy
+ 
 After much deliberation and thought process, Texas Instruments AWR1642 was finalised for its promising specifications and wide operating temperature range. The sensor has all the essentials to meet operational requirements cited in the relevant section.
 Datasheet of AWR1642 is provided in the relevant sections.
 Moreover, effort has been focused on development and implementation of a cheap, rugged and qualified product. The software programmable parameters offer reduced time to market by reducing development cycle. Besides, radar on chip architecture offers optimised performance in a small footprint. The micro strip patch antennae on the development board have a gain of 10.5 dBi. This multi-antennae solution can be exploited for angle of arrival estimation to achieve better altitude measurements against mountainous terrain.
