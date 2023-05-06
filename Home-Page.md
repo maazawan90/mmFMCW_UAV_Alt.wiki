@@ -68,7 +68,9 @@ One of the most important aspect of careful system engineering is the ability to
     </tbody>
 </table>
 
+</p>
 
+<p align="center"><b>Table 1 Operational Requirements</p>
 
 ## Platform Selection
 After much deliberation and thought process, Texas Instruments AWR1642 was finalised for its promising specifications and wide operating temperature range. . Product Datasheet of AWR1642 is provided in the repository for reference.
