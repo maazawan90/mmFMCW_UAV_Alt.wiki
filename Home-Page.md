@@ -1,6 +1,6 @@
 # Introduction:
 A mmWave FMCW (Frequency Modulated Continuous Wave) radar altimeter is a type of altimeter that uses radar technology to measure altitude. It operates at millimeter wavelengths, typically between 24 GHz and 81 GHz, and uses FMCW radar technology to measure altitude by transmitting a frequency-modulated signal and measuring the difference in intermediate frequency extracted from the reflected signal.
-![image](https://user-images.githubusercontent.com/18481733/236611657-1b7b6ebe-a8c8-4eb8-b51d-b1878e65a95d.png)
+
 Compared to barometric and GPS altimeters, mmWave FMCW radar altimeters have the advantage of being able to provide highly accurate altitude measurements even in adverse weather conditions or in situations where GPS signals may be attenuated. However, their true potential is exercised during aircraft landing. There are minimum altitude requirements for commercial aircraft and UAVs when approaching for landing. The exact minimum altitude varies depending on factors such as the aircraft type, airport procedures, and weather conditions, but in general, commercial aircraft are required to maintain a minimum altitude of 1,000 feet above the ground level (AGL) when approaching for landing. UAV, on the other side see a much relaxed requirement of only 400 feet AGL.
 
 In UAV applications, mmWave FMCW radar altimeters can be used in unison with barometric and GPS altimeters to provide redundancy and increase safety. By using multiple altitude measurement devices, UAV operators can ensure that they have a complete picture of the UAV altitude, and can make informed decisions about how to operate the UAV safely and effectively.
@@ -81,5 +81,8 @@ Famous manufacturers include Texas Instruments,Infineon, Analog Devices, NXP Sem
 After much deliberation and thought process, Texas Instruments AWR1642 was finalised for its promising specifications and wide operating temperature range. The sensor has all the essentials to meet operational requirements cited in the relevant section.
 Datasheet of AWR1642 is provided in the relevant sections.
 Moreover, effort has been focused on development and implementation of a cheap, rugged and qualified product. The software programmable parameters offer reduced time to market by reducing development cycle. Besides, radar on chip architecture offers optimised performance in a small footprint. The micro strip patch antennae on the development board have a gain of 10.5 dBi. This multi-antennae solution can be exploited for angle of arrival estimation to achieve better altitude measurements against mountainous terrain.
-The following section illustrates the functional block diagram of a radar altimeter. 
+The following section illustrates the functional block diagram of an FMCW radar . 
+
+![image](https://user-images.githubusercontent.com/18481733/236611757-26308b4b-2fc4-4ca3-90bd-5851a6ac2005.png)
+
 Currently, the short term goal is development of first prototype capable of taking static measurements in a lab environment.
