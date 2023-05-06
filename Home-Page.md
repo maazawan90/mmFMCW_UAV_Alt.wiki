@@ -82,12 +82,15 @@ Software defined radar | Desirable | Low priority | Test bench
 </html>
 
 ## Platform Selection
-After much deliberation and thought process, Texas Instruments AWR1642 was finalised for its promising specifications and wide operating temperature range. The sensor has all the essentials to meet operational requirements cited in the relevant section.
-Datasheet of AWR1642 is provided in the relevant sections.
-Moreover, effort has been focused on development and implementation of a cheap, rugged and qualified product. The software programmable parameters offer reduced time to market by reducing development cycle. Besides, radar on chip architecture offers optimised performance in a small footprint. The micro strip patch antennae on the development board have a gain of 10.5 dBi. This multi-antennae solution can be exploited for angle of arrival estimation to achieve better altitude measurements against mountainous terrain.
-The following section illustrates the functional block diagram of an FMCW radar . 
+After much deliberation and thought process, Texas Instruments AWR1642 was finalised for its promising specifications and wide operating temperature range. . Product Datasheet of AWR1642 is provided in the repository for reference.
+Platform selection is crucial in ensuring that the sensor fulfils the operational requirements whilst providing seamless design philosophy and rich resource and community support. Having previously worked with Texas instruments simplelink radios including CC1310/CC1312, it was safe to consider a device from same manufacturer given the positive learning and collaborative experience on their E2E forum. Besides, the software development kit for both devices uses TI real time operating system and similar coding style in their reference designs. It is imperative at this stage to illustrate the components of a radar of chip sensor like AWR1642.
 
 ![image](https://user-images.githubusercontent.com/18481733/236611757-26308b4b-2fc4-4ca3-90bd-5851a6ac2005.png)
+
+ effort has been focused on development and implementation of a cheap, rugged and qualified product. The software programmable parameters offer reduced time to market by reducing development cycle. Besides, radar on chip architecture offers optimised performance in a small footprint. The micro strip patch antennae on the development board have a gain of 10.5 dBi. This multi-antennae solution can be exploited for angle of arrival estimation to achieve better altitude measurements against mountainous terrain.
+The following section illustrates the functional block diagram of an FMCW radar . 
+
+
 
 ## Design philosphy
  
