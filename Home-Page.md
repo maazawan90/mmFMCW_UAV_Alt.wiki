@@ -5,8 +5,7 @@ Compared to barometric and GPS altimeters, mmWave FMCW radar altimeters have the
 
 In UAV applications, mmWave FMCW radar altimeters can be used in unison with barometric and GPS altimeters to provide redundancy and increase safety. By using multiple altitude measurement devices, UAV operators can ensure that they have a complete picture of the UAV altitude, and can make informed decisions about how to operate the UAV safely and effectively.
 <figure>
-<width="320" height="240" title="Radar 
-Altimeter Operation">
+<width="320" height="240" title="Radar Altimeter Operation">
 <img src="https://user-images.githubusercontent.com/18481733/236612713-2250efb5-cbb2-46ee-8fae-e028f1231199.png" alt="Trulli" style="width:50%">
 <figcaption align = "center"><b>Fig.1 - Radar Altimeter Operation</b></figcaption>
 </figure>
