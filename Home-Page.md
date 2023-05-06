@@ -37,6 +37,49 @@ One of the most important aspect of careful system engineering is the ability to
 
 </p>
 
+<table align="center">
+    <thead>
+        <tr>
+            <th>Requirement</th>
+            <th>Value</th>
+            <th>Priority</th>
+            <th>Remarks</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Max range</td>
+            <td>&gt;500ft</td>
+            <td>Mandatory</td>
+            <td>Landing profile</td>
+        </tr>
+        <tr>
+            <td>Range resolution</td>
+            <td>10-30cm</td>
+            <td>Mandatory</td>
+            <td>Better than 30cm</td>
+        </tr>
+        <tr>
+            <td>Target update Rate</td>
+            <td>50Hz</td>
+            <td>Mandatory</td>
+            <td>Platform velocity</td>
+        </tr>
+        <tr>
+            <td>Weight on wheels feature</td>
+            <td>Desirable</td>
+            <td>Low priority</td>
+            <td>For landing switch</td>
+        </tr>
+        <tr>
+            <td>Software defined radar</td>
+            <td>Desirable</td>
+            <td>Low priority</td>
+            <td>Test bench</td>
+        </tr>
+    </tbody>
+</table>
+
 
 
 ## Platform Selection
