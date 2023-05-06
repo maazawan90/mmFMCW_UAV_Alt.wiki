@@ -25,51 +25,17 @@ The main goal of literature review is deliberation of following consideration:
 Rationalisation of operational requirements stems from the need to keep them as close to real use cases as possible. Potential use cases are either commercial UAV or commercial aircraft. As highlighted in the previous section, one of the critical requirement is ability of radar sensor to detect the surface of earth from a certain altitude. The maximum value of this altitude defines the range of altimeter. Commercial aircraft in their landing approach can accelerate to velocities as high as 240 Kph. It is at this period in aircraft flight when the requirement of swift altitude update rate is highest. Hence the update rate must be a function of platform velocity. The choice of 50 Hz is motivated by velocities of most commercial UAV and aircraft. The altimeter is being developed to serve multiple roles. Besides the main role, the secondary prospect is ability to detect surface of runway with very fine resolution to report successful touchdown of aircraft on runway. This added functionality shall serve as a backup to "weight on wheels" system in the event of mechanical switch failure. 
 One of the most important aspect of careful system engineering is the ability to foresee and orchestrate valuable requirements that not only serve a means to an end but pave way for smooth project execution. This vision can be realised by opting the most optimal design philosophy to lock a waveform as a result of testing and optimisation on a test bench. The development platform chosen for the project provides generous opportunities to tune and test the FMCW waveform for the intended application by virtue of software programmable parameters. Software defined radar approach can lead to quick prototyping, choosing the FMCW waveform parameters and subsequently testing in lab and eventually in the field.
 
-<div style="text-align:center">
-  <table>
-    <thead>
-      <tr>
-        <th>Requirement</th>
-        <th>Value</th>
-        <th>Priority</th>
-        <th>Remarks</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td>Max range</td>
-        <td>>500ft</td>
-        <td>Mandatory</td>
-        <td>Landing profile</td>
-      </tr>
-      <tr>
-        <td>Range resolution</td>
-        <td>10-30cm</td>
-        <td>Mandatory</td>
-        <td>Better than 30cm</td>
-      </tr>
-      <tr>
-        <td>Target update Rate</td>
-        <td>50Hz</td>
-        <td>Mandatory</td>
-        <td>Platform velocity</td>
-      </tr>
-      <tr>
-        <td>Weight on wheels feature</td>
-        <td>Desirable</td>
-        <td>Low priority</td>
-        <td>For landing switch</td>
-      </tr>
-      <tr>
-        <td>Software defined radar</td>
-        <td>Desirable</td>
-        <td>Low priority</td>
-        <td>Test bench</td>
-      </tr>
-    </tbody>
-  </table>
-</div>
+<p align="center">
 
+| Requirement | Value | Priority | Remarks |
+| --- | --- | --- | --- |
+| Max range | >500ft | Mandatory | Landing profile |
+| Range resolution | 10-30cm | Mandatory | Better than 30cm |
+| Target update Rate | 50Hz | Mandatory | Platform velocity |
+| Weight on wheels feature | Desirable | Low priority | For landing switch |
+| Software defined radar | Desirable | Low priority | Test bench |
+
+</p>
 
 
 
