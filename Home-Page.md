@@ -77,7 +77,7 @@ After much deliberation and thought process, Texas Instruments AWR1642 was final
 Platform selection is crucial in ensuring that the sensor fulfils the operational requirements whilst providing seamless design philosophy and rich resource and community support. Having previously worked with Texas instruments simplelink radios including CC1310/CC1312, it was safe to consider a device from same manufacturer given the positive learning and collaborative experience on their E2E forum. Besides, the software development kit for both devices uses TI real time operating system and similar coding style in their reference designs. It is imperative at this stage to illustrate the components of a radar of chip sensor like AWR1642.
 
 <p align="center">
-  <img width="600" height="400" title="Fig.1 Radar on chip block diagram" src="https://user-images.githubusercontent.com/18481733/236611757-26308b4b-2fc4-4ca3-90bd-5851a6ac2005.png">
+  <img title="Fig.1 Radar on chip block diagram" src="https://user-images.githubusercontent.com/18481733/236611757-26308b4b-2fc4-4ca3-90bd-5851a6ac2005.png">
 </p>
 
 <p align="center"><b>Fig.2 Radar on Chip Block Diagram</p>
