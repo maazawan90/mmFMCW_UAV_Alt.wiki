@@ -128,3 +128,11 @@ The design philosophy entails the process being adapted to achieve the intended 
 [Waveform test bench](https://github.com/maazawan90/mmFMCW_UAV_Alt/wiki/Waveform-Testbench)
 
 It is recommended that product developers with little background in radar system design may refer the respective resource for thorough understanding.
+# Design:
+Design of mmwave radar altimeter is centred around orchestrating the FMCW waveform that achieves the desired operation. Choice of millimetre wavelength for the target application indirectly affects the range resolution by virtue of more band available at such high frequencies. As mentioned in the device specifications, the operating bandwidth may be chosen to be between 76 to 77 GHz or 77 to 81 GHz. It is evident that the latter is a better candidate for use since this bandwidth referred to as the chirp bandwidth is inversely proportional to range resolution of an FMCW radar.
+The most important objective of radar altimeter design is maximising range and minimising the range resolution. This section will cover the bottlenecks, correlations and the mathematical expressions governing these two design parameters. 
+## Radar Cross Section
+
+
+![image](https://user-images.githubusercontent.com/18481733/236699346-0f53dcdd-ee00-4266-9b95-a11410dd70a9.png)
+ 
