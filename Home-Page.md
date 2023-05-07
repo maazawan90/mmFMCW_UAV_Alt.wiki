@@ -90,18 +90,20 @@ The specifications of AWR1642,its development board AWR1642BOOST and succinct re
 
 Section | Subsystem | Description | Specification | Remarks
 -- | -- | -- | -- | --
-RF | Tx | Transmit chain | 02x transmitter | Programmable number of channels
-RF | Rx | Receive chain | 04x receivers | Programmable number of channels
-RF | Synthesizer | Bandwidth | 76-81 GHz | Programmable 76-77,77-81GHz
+RF | Tx | Transmit chain | 02 x transmitter | Programmable number of channels
+RF | Rx | Receive chain | 04 x receivers | Programmable number of channels
+RF | Synthesizer | Bandwidth | 76-81 GHz | Programmable 76-77,77-81 GHz
 RF | Synthesizer | Chirp Slope | upto 50MHz/US | Programmable, direct impact on range resolution
 RF | PA | Power amplifier | 12 dBm | Programmable with 2 dB   steps,     important aspect in radar range equation
-RF | LNA | Low noise amplifier | 36dB | Programmable with 2 dB steps
-RF | Antenna | Gain | 10.5dBi | Micro-strip patch array
+RF | LNA | Low noise amplifier | 36 dB | Programmable with 2 dB steps
+RF | Antenna | Gain | 10.5 dBi |04 x MPA on AWR1642BOOST
+RF | Antenna | HPBW | 15  | 04 x MPA on AWR1642BOOST
+RF | Antenna | HPBW | 15  | 04 x MPA on AWR1642BOOST
 RF | IF-Filter | Intermediate Frequency | 5MHz | Direct impact on max RF Range
 Analog | LP-Filter | Low pass filter | 175KHz-5MHz | Software Programmable
 Analog | ADC | Sampling rate and type | Complex 6.25MSPS | Complex Baseband architecture
-Digital | MSS | Master sub-system | 200MHz Clock | Medium Access Control and software flow
-Digital | DSS | Digital sub-system | 600MHz Clock | DSP for radar signal processing and detection algorithms
+Digital | MSS | Master sub-system | 200MHz Clock | Controller for Medium Access Control and software flow
+Digital | DSS | Digital sub-system | 600MHz Clock | C674 DSP for radar signal processing and detection algorithms
 
 
 
