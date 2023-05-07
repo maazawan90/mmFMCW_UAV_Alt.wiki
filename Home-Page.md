@@ -76,111 +76,99 @@ A summary of operational requirements is given in the table below:
 Platform selection is crucial in ensuring that the sensor fulfils the operational requirements whilst providing seamless design philosophy and rich resource and community support. Being versed with Texas instruments Simplelink radios, CC1310 and CC1312, it was imperative to consider a device from same ecosystem. Having rich collaborative experience with experts on E2E forum was another aspect that played an important role in governing the eventual decision. Moreover, the software development kit for both devices uses same TI-RTOS and similar coding flow in their reference designs. 
 It is appropriate at this stage to illustrate the components of an FMCW radar on chip system.
 
-<p align="center">
-  <img title="Fig.1 Radar on chip block diagram" src="https://user-images.githubusercontent.com/18481733/236611757-26308b4b-2fc4-4ca3-90bd-5851a6ac2005.png">
-</p>
-
-<p align="center"><b>Fig.2 Block Diagram of FMCW Radar on Chip</p>
-
-The block diagram shows basic building blocks of the system under discussion. Sub-systems can be categorised into three sections including RF, analog and digital. Each section comprises a different technology domain and specifications of sub-systems have repercussions in overall performance of altimeter.
-Specifications of each section are given in the table below:
-<html>
-<head>
-<style>
-table {
-  margin: auto;
-  text-align: center;
-}
-</style>
-</head>
-<body>
 <table>
-  <tr>
-    <th>Section</th>
-    <th>Subsystem</th>
-    <th>Description</th>
-    <th>Specification</th>
-    <th>Remarks</th>
-  </tr>
-  <tr>
-    <td>RF</td>
-    <td>Tx</td>
-    <td>Transmit chain</td>
-    <td>02x transmitter</td>
-    <td>Programmable number of channels</td>
-  </tr>
-  <tr>
-    <td>RF</td>
-    <td>Rx</td>
-    <td>Receive chain</td>
-    <td>04x receivers</td>
-    <td>Programmable number of channels</td>
-  </tr>
-  <tr>
-    <td>RF</td>
-    <td>Synthesizer</td>
-    <td>Bandwidth</td>
-    <td>76-81 GHz</td>
-    <td>Programmable 76-77, 77-81GHz</td>
-  </tr>
-  <tr>
-    <td>RF</td>
-    <td>Synthesizer</td>
-    <td>Chirp Slope</td>
-    <td>up to 50MHz/US</td>
-    <td>Programmable, direct impact on range resolution</td>
-  </tr>
-  <tr>
-    <td>RF</td>
-    <td>PA</td>
-    <td>Power amplifier</td>
-    <td>12 dBm</td>
-    <td>Programmable with 2 dB steps, important aspect in radar range equation</td>
-  </tr>
-  <tr>
-    <td>RF</td>
-    <td>LNA</td>
-    <td>Low noise amplifier</td>
-    <td>36dB</td>
-    <td>Programmable with 2 dB steps</td>
-  </tr>
-  <tr>
-    <td>RF</td>
-    <td>Antenna</td>
-    <td>Gain</td>
-    <td>10.5dBi</td>
-    <td>Micro-strip patch array</td>
-  </tr>
-  <tr>
-    <td>RF</td>
-    <td>IF-Filter</td>
-    <td>Intermediate Frequency</td>
-    <td>5MHz</td>
-    <td>Direct impact on max RF Range</td>
-  </tr>
-  <tr>
-    <td>Analog</td>
-    <td>LP-Filter</td>
-    <td>Low pass filter</td>
-    <td>175KHz-5MHz</td>
-    <td>Software Programmable</td>
-  </tr>
-  <tr>
-    <td>Analog</td>
-    <td>ADC</td>
-    <td>Sampling rate and type</td>
-    <td>Complex 6.25MSPS</td>
-    <td>Complex Baseband architecture</td>
-  </tr>
-  <tr>
-    <td>Digital</td>
-    <td>MSS</td>
-    <td>Master sub-system</td>
-    <td>200MHz Clock</td>
-    <td>Medium Access Control and software flow</td>
-  </tr>
-  <tr>
-    <td>Digital</td
+  <thead>
+    <tr>
+      <th>Section</th>
+      <th>Subsystem</th>
+      <th>Description</th>
+      <th>Specification</th>
+      <th>Remarks</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>RF</td>
+      <td>Tx</td>
+      <td>Transmit chain</td>
+      <td>02x transmitter</td>
+      <td>Programmable number of channels</td>
+    </tr>
+    <tr>
+      <td>RF</td>
+      <td>Rx</td>
+      <td>Receive chain</td>
+      <td>04x receivers</td>
+      <td>Programmable number of channels</td>
+    </tr>
+    <tr>
+      <td>RF</td>
+      <td>Synthesizer</td>
+      <td>Bandwidth</td>
+      <td>76-81 GHz</td>
+      <td>Programmable 76-77,77-81GHz</td>
+    </tr>
+    <tr>
+      <td>RF</td>
+      <td>Synthesizer</td>
+      <td>Chirp Slope</td>
+      <td>upto 50MHz/US</td>
+      <td>Programmable, direct impact on range resolution</td>
+    </tr>
+    <tr>
+      <td>RF</td>
+      <td>PA</td>
+      <td>Power amplifier</td>
+      <td>12 dBm</td>
+      <td>Programmable with 2 dB steps, important aspect in radar range equation</td>
+    </tr>
+    <tr>
+      <td>RF</td>
+      <td>LNA</td>
+      <td>Low noise amplifier</td>
+      <td>36dB</td>
+      <td>Programmable with 2 dB steps</td>
+    </tr>
+    <tr>
+      <td>RF</td>
+      <td>Antenna</td>
+      <td>Gain</td>
+      <td>10.5dBi</td>
+      <td>Micro-strip patch array</td>
+    </tr>
+    <tr>
+      <td>RF</td>
+      <td>IF-Filter</td>
+      <td>Intermediate Frequency</td>
+      <td>5MHz</td>
+      <td>Direct impact on max RF Range</td>
+    </tr>
+    <tr>
+      <td>Analog</td>
+      <td>LP-Filter</td>
+      <td>Low pass filter</td>
+      <td>175KHz-5MHz</td>
+      <td>Software Programmable</td>
+    </tr>
+    <tr>
+      <td>Analog</td>
+      <td>ADC</td>
+      <td>Sampling rate and type</td>
+      <td>Complex 6.25MSPS</td>
+      <td>Complex Baseband architecture</td>
+    </tr>
+    <tr>
+      <td>Digital</td>
+      <td>MSS</td>
+      <td>Master sub-system</td>
+      <td>200MHz Clock</td>
+      <td>Medium Access Control and software flow</td>
+    </tr>
+    <tr>
+      <td>Digital</td>
+      <td>DSS</td>
+      <td>Digital sub-system
+
 
 
 Effort was focused on development and implementation of a cheap, rugged and qualified product. The software programmable parameters offer reduced time to market by reducing development cycle. Besides, radar on chip architecture offers optimised performance in a small footprint. The micro strip patch antennae on the development board have a gain of 10.5 dBi. This multi-antennae solution can be exploited for angle of arrival estimation to achieve better altitude measurements against mountainous terrain. More on this in subsequent sections.
