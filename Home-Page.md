@@ -77,7 +77,7 @@ Platform selection is crucial in ensuring that the sensor fulfils the operationa
 It is appropriate at this stage to illustrate the components of an FMCW radar on chip system.
 Effort was focused on development and implementation of a cheap, rugged and qualified product. The software programmable parameters offer reduced time to market by reducing development cycle. Besides, radar on chip architecture offers optimised performance in a small footprint. The micro strip patch antennae on the development board have a gain of 10.5 dBi. This multi-antennae solution can be exploited for angle of arrival estimation to achieve better altitude measurements against mountainous terrain. More on this in subsequent sections.
 After much deliberation and thought process, Texas Instruments AWR1642 was finalised for its promising specifications and wide operating temperature range. Product Datasheet of AWR1642 is provided in the repository for reference.
-The specifications of AWR1642,its development board AWR1642BOOST and their impact on operational requirements are elaborated in the following table:
+The specifications of AWR1642,its development board AWR1642BOOST and succinct remarks are elaborated in the following table:
 
 <html 
 <head>
@@ -109,7 +109,7 @@ Digital | DSS | Digital sub-system | 600MHz Clock | DSP for radar signal process
 
 </html>
 
-
+The impact of these specification on the design of radar altimeter are discussed with reasonable detail in subsequent sections.
 
 ## Design philosphy
  
