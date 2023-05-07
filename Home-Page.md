@@ -76,7 +76,7 @@ A summary of operational requirements is given in the table below:
 Platform selection is crucial in ensuring that the sensor fulfils the operational requirements whilst providing seamless design philosophy and rich resource and community support. Being versed with Texas instruments Simplelink radios, CC1310 and CC1312, it was imperative to consider a device from same ecosystem. Having rich collaborative experience with experts on E2E forum was another aspect that played an important role in governing the eventual decision. Moreover, the software development kit for both devices uses same TI-RTOS and similar coding flow in their reference designs. 
 It is appropriate at this stage to illustrate the components of an FMCW radar on chip system.
 Effort was focused on development and implementation of a cheap, rugged and qualified product. The software programmable parameters offer reduced time to market by reducing development cycle. Besides, radar on chip architecture offers optimised performance in a small footprint. The micro strip patch antennae on the development board have a gain of 10.5 dBi. This multi-antennae solution can be exploited for angle of arrival estimation to achieve better altitude measurements against mountainous terrain. More on this in subsequent sections.
-After much deliberation and thought process, Texas Instruments AWR1642 was finalised for its promising specifications and wide operating temperature range. Product Datasheet of AWR1642 is provided in the repository for reference.
+After much deliberation and thought process, Texas Instruments AWR1642 was finalised for its promising specifications and wide operating temperature range. However, it must be noted here that AWR1843 offers better performance in long range applications. Comparative analysis with devices from same and different manufacturers have been deliberately skipped for now. Product Datasheet of AWR1642 is provided in the repository for reference.
 The specifications of AWR1642,its development board AWR1642BOOST and succinct remarks are elaborated in the following table:
 
 <html 
@@ -105,14 +105,13 @@ Analog | ADC | Sampling rate and type | Complex 6.25MSPS | Complex Baseband arch
 Digital | MSS | Master sub-system | 200MHz Clock | Controller for Medium Access Control and software flow
 Digital | DSS | Digital sub-system | 600MHz Clock | C674 DSP for radar signal processing and detection algorithms
 
-
-
 </body>
 
 </html>
 
-The impact of these specification on the design of radar altimeter are discussed with reasonable detail in subsequent sections.
+The impact of these specification on the performance of radar altimeter shall be discussed with reasonable detail in design section.
 
-## Design philosphy
- 
+## Design philosophy
+The design philosophy entails the process being adapted to achieve the intended operational requirements. Following key aspects will derive the design process:
+
 
