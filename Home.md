@@ -116,10 +116,15 @@ The impact of these specification on the performance of radar altimeter shall be
 The design philosophy entails the process being adapted to achieve the intended operational requirements. Following key aspects will derive the design process:
 
 [RF Front End configuration](https://github.com/maazawan90/mmFMCW_UAV_Alt/wiki/RF-Front-End-Configuration)
+
 [ADC samples acquisition](https://github.com/maazawan90/mmFMCW_UAV_Alt/wiki/ADC-samples-acquisition)
+
 [Fast Fourier Transform](https://github.com/maazawan90/mmFMCW_UAV_Alt/wiki/Fast-Fourier-Transform)
+
 [Object detection](https://github.com/maazawan90/mmFMCW_UAV_Alt/wiki/Object-detection-in-range-bins)
+
 [Range profile and point cloud](https://github.com/maazawan90/mmFMCW_UAV_Alt/wiki/Range-profile-and-point-cloud)
+
 [Waveform test bench](https://github.com/maazawan90/mmFMCW_UAV_Alt/wiki/Waveform-Testbench)
 
 It is recommended that product developers with little background in radar system design may refer the respective resource for thorough understanding.
