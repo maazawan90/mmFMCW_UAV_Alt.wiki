@@ -97,8 +97,8 @@ RF | Synthesizer | Chirp Slope | upto 50MHz/US | Programmable, direct impact on 
 RF | PA | Power amplifier | 12 dBm | Programmable with 2 dB   steps,     important aspect in radar range equation
 RF | LNA | Low noise amplifier | 36 dB | Programmable with 2 dB steps
 RF | Antenna | Gain | 10.5 dBi |04 x MPA on AWR1642BOOST
-RF | Antenna | HPBW | 15  | 04 x MPA on AWR1642BOOST
-RF | Antenna | HPBW | 15  | 04 x MPA on AWR1642BOOST
+RF | Antenna | HPBW-Elevation | 30°  | ------//---------- 
+RF | Antenna | HPBW-Horizontal | 60°  | ------//----------
 RF | IF-Filter | Intermediate Frequency | 5MHz | Direct impact on max RF Range
 Analog | LP-Filter | Low pass filter | 175KHz-5MHz | Software Programmable
 Analog | ADC | Sampling rate and type | Complex 6.25MSPS | Complex Baseband architecture
