@@ -115,4 +115,4 @@ The impact of these specification on the performance of radar altimeter shall be
 ## Design philosophy
 The design philosophy entails the process being adapted to achieve the intended operational requirements. Following key aspects will derive the design process:
 
-
+![image](https://user-images.githubusercontent.com/18481733/236681782-acb27b5c-314e-4145-a5c6-b6a133da2a29.png)
