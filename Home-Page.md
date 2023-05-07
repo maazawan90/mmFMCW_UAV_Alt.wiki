@@ -71,7 +71,7 @@ A summary of operational requirements is given in the table below:
 
 <p align="center"><b>Table 1 Operational Requirements</p>
 
-## Platform Selection
+## Platform Selection and Specifications
 
 Platform selection is crucial in ensuring that the sensor fulfils the operational requirements whilst providing seamless design philosophy and rich resource and community support. Being versed with Texas instruments Simplelink radios, CC1310 and CC1312, it was imperative to consider a device from same ecosystem. Having rich collaborative experience with experts on E2E forum was another aspect that played an important role in governing the eventual decision. Moreover, the software development kit for both devices uses same TI-RTOS and similar coding flow in their reference designs. 
 It is appropriate at this stage to illustrate the components of an FMCW radar on chip system.
