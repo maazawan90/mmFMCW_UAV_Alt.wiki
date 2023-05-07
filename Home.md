@@ -114,7 +114,8 @@ The impact of these specification on the performance of radar altimeter shall be
 
 ## Design Philosophy
 The design philosophy entails the process being adapted to achieve the intended operational requirements. Following key aspects will derive the design process:
-[****RF Front End configuration](https://github.com/maazawan90/mmFMCW_UAV_Alt/wiki/Test-Page)
+
+[RF Front End configuration](https://github.com/maazawan90/mmFMCW_UAV_Alt/wiki/Test-Page)
 * ADC samples acquisition
 * Fast Fourier Transform
 * Object detection in range bins
