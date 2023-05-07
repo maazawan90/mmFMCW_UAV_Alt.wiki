@@ -75,105 +75,129 @@ A summary of operational requirements is given in the table below:
 
 Platform selection is crucial in ensuring that the sensor fulfils the operational requirements whilst providing seamless design philosophy and rich resource and community support. Being versed with Texas instruments Simplelink radios, CC1310 and CC1312, it was imperative to consider a device from same ecosystem. Having rich collaborative experience with experts on E2E forum was another aspect that played an important role in governing the eventual decision. Moreover, the software development kit for both devices uses same TI-RTOS and similar coding flow in their reference designs. 
 It is appropriate at this stage to illustrate the components of an FMCW radar on chip system.
-
-<table>
-  <thead>
-    <tr>
-      <th>Section</th>
-      <th>Subsystem</th>
-      <th>Description</th>
-      <th>Specification</th>
-      <th>Remarks</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>RF</td>
-      <td>Tx</td>
-      <td>Transmit chain</td>
-      <td>02x transmitter</td>
-      <td>Programmable number of channels</td>
-    </tr>
-    <tr>
-      <td>RF</td>
-      <td>Rx</td>
-      <td>Receive chain</td>
-      <td>04x receivers</td>
-      <td>Programmable number of channels</td>
-    </tr>
-    <tr>
-      <td>RF</td>
-      <td>Synthesizer</td>
-      <td>Bandwidth</td>
-      <td>76-81 GHz</td>
-      <td>Programmable 76-77,77-81GHz</td>
-    </tr>
-    <tr>
-      <td>RF</td>
-      <td>Synthesizer</td>
-      <td>Chirp Slope</td>
-      <td>upto 50MHz/US</td>
-      <td>Programmable, direct impact on range resolution</td>
-    </tr>
-    <tr>
-      <td>RF</td>
-      <td>PA</td>
-      <td>Power amplifier</td>
-      <td>12 dBm</td>
-      <td>Programmable with 2 dB steps, important aspect in radar range equation</td>
-    </tr>
-    <tr>
-      <td>RF</td>
-      <td>LNA</td>
-      <td>Low noise amplifier</td>
-      <td>36dB</td>
-      <td>Programmable with 2 dB steps</td>
-    </tr>
-    <tr>
-      <td>RF</td>
-      <td>Antenna</td>
-      <td>Gain</td>
-      <td>10.5dBi</td>
-      <td>Micro-strip patch array</td>
-    </tr>
-    <tr>
-      <td>RF</td>
-      <td>IF-Filter</td>
-      <td>Intermediate Frequency</td>
-      <td>5MHz</td>
-      <td>Direct impact on max RF Range</td>
-    </tr>
-    <tr>
-      <td>Analog</td>
-      <td>LP-Filter</td>
-      <td>Low pass filter</td>
-      <td>175KHz-5MHz</td>
-      <td>Software Programmable</td>
-    </tr>
-    <tr>
-      <td>Analog</td>
-      <td>ADC</td>
-      <td>Sampling rate and type</td>
-      <td>Complex 6.25MSPS</td>
-      <td>Complex Baseband architecture</td>
-    </tr>
-    <tr>
-      <td>Digital</td>
-      <td>MSS</td>
-      <td>Master sub-system</td>
-      <td>200MHz Clock</td>
-      <td>Medium Access Control and software flow</td>
-    </tr>
-    <tr>
-      <td>Digital</td>
-      <td>DSS</td>
-      <td>Digital sub-system
-
-
-
 Effort was focused on development and implementation of a cheap, rugged and qualified product. The software programmable parameters offer reduced time to market by reducing development cycle. Besides, radar on chip architecture offers optimised performance in a small footprint. The micro strip patch antennae on the development board have a gain of 10.5 dBi. This multi-antennae solution can be exploited for angle of arrival estimation to achieve better altitude measurements against mountainous terrain. More on this in subsequent sections.
 After much deliberation and thought process, Texas Instruments AWR1642 was finalised for its promising specifications and wide operating temperature range. Product Datasheet of AWR1642 is provided in the repository for reference.
 The specifications of AWR1642,its development board AWR1642BOOST and their impact on operational requirements are elaborated in the following table:
+
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/Maaz/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/Maaz/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+<style>
+<!--table
+	{mso-displayed-decimal-separator:"\.";
+	mso-displayed-thousand-separator:"\,";}
+@page
+	{margin:.75in .7in .75in .7in;
+	mso-header-margin:.3in;
+	mso-footer-margin:.3in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Calibri, sans-serif;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl65
+	{text-align:center;}
+.xl66
+	{font-size:12.0pt;
+	font-family:"Times New Roman", serif;
+	mso-font-charset:0;
+	text-align:center;}
+.xl67
+	{vertical-align:middle;}
+.xl68
+	{font-size:14.0pt;
+	font-weight:700;
+	font-family:"Times New Roman", serif;
+	mso-font-charset:0;
+	text-align:center;}
+.xl69
+	{font-size:14.0pt;
+	font-weight:700;}
+.xl70
+	{font-size:12.0pt;
+	font-family:"Times New Roman", serif;
+	mso-font-charset:0;
+	text-align:center;
+	vertical-align:middle;}
+.xl71
+	{font-size:12.0pt;
+	font-family:"Times New Roman", serif;
+	mso-font-charset:0;
+	text-align:center;
+	vertical-align:middle;
+	white-space:normal;}
+.xl72
+	{font-size:12.0pt;
+	font-family:"Times New Roman", serif;
+	mso-font-charset:0;}
+.xl73
+	{font-size:12.0pt;
+	font-family:"Times New Roman", serif;
+	mso-font-charset:0;
+	text-align:center;
+	white-space:normal;}
+-->
+</style>
+</head>
+
+<body link="#0563C1" vlink="#954F72">
+
+
+
+Section | Subsystem | Description | Specification | Remarks
+-- | -- | -- | -- | --
+RF | Tx | Transmit chain | 02x transmitter | Programmable number of channels
+RF | Rx | Receive chain | 04x receivers | Programmable number of channels
+RF | Synthesizer | Bandwidth | 76-81 GHz | Programmable 76-77,77-81GHz
+RF | Synthesizer | Chirp Slope | upto 50MHz/US | Programmable, direct impact on range resolution
+RF | PA | Power amplifier | 12 dBm | Programmable with 2 dB   steps,     important aspect in radar range equation
+RF | LNA | Low noise amplifier | 36dB | Programmable with 2 dB steps
+RF | Antenna | Gain | 10.5dBi | Micro-strip patch array
+RF | IF-Filter | Intermediate Frequency | 5MHz | Direct impact on max RF Range
+Analog | LP-Filter | Low pass filter | 175KHz-5MHz | Software Programmable
+Analog | ADC | Sampling rate and type | Complex 6.25MSPS | Complex Baseband architecture
+Digital | MSS | Master sub-system | 200MHz Clock | Medium Access Control and software flow
+Digital | DSS | Digital sub-system | 600MHz Clock | DSP for radar signal processing and detection algorithms
+
+
+
+</body>
+
+</html>
+
+
 
 ## Design philosphy
  
