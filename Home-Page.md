@@ -117,8 +117,8 @@ The design philosophy entails the process being adapted to achieve the intended 
 * RF Front End configuration
 * ADC samples acquisition
 * Fast Fourier Transform
-* Object detection from range bins
+* Object detection in range bins
 * Sending data to GUI over UART
 * Evaluation of configurations on GUI test bench
 * Finalisation of configuration for specific use case
-
+It is recommended that product developers with little background in radar system design may refer the respective resource for thorough understanding.
