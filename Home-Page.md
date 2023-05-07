@@ -112,13 +112,13 @@ Digital | DSS | Digital sub-system | 600MHz Clock | C674 DSP for radar signal pr
 
 The impact of these specification on the performance of radar altimeter shall be discussed with reasonable detail in design section.
 
-## Design philosophy
+## Design Philosophy
 The design philosophy entails the process being adapted to achieve the intended operational requirements. Following key aspects will derive the design process:
-RF Front End configuration
-ADC samples acquisition
-Fast Fourier Transform
-Object detection from range bins
-Sending data to GUI over UART
-Evaluation of configurations on GUI test bench
-Finalisation of configuration for specific use case
+* RF Front End configuration
+* ADC samples acquisition
+* Fast Fourier Transform
+* Object detection from range bins
+* Sending data to GUI over UART
+* Evaluation of configurations on GUI test bench
+* Finalisation of configuration for specific use case
 
