@@ -134,8 +134,8 @@ The most important objective of radar altimeter design is maximising range and m
 ## Radar Cross Section
 
 <p align="center">
-  <img width="400" height="300" title="Fig.2 Surface illuminated Area" src="https://user-images.githubusercontent.com/18481733/236699452-bd2a4b6e-1397-4318-a65c-c089f4de6de3.png">
+  <img width="400" height="300" title="Fig.2 Illuminated Surface Area" src="https://user-images.githubusercontent.com/18481733/236699563-2c9da8e0-22d2-4160-b715-a6c89562d303.png">
 </p>
 
-<p align="center"><b>Fig.2 Surface illuminated Area</p>
+<p align="center"><b>Fig.2 Illuminated Surface Area</p>
  
