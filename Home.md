@@ -133,6 +133,9 @@ Design of mmwave radar altimeter is centred around orchestrating the FMCW wavefo
 The most important objective of radar altimeter design is maximising range and minimising the range resolution. This section will cover the bottlenecks, correlations and the mathematical expressions governing these two design parameters. 
 ## Radar Cross Section
 
+<p align="center">
+  <img width="400" height="300" title="Fig.2 Surface illuminated Area" src="https://user-images.githubusercontent.com/18481733/236699452-bd2a4b6e-1397-4318-a65c-c089f4de6de3.png">
+</p>
 
-![image](https://user-images.githubusercontent.com/18481733/236699346-0f53dcdd-ee00-4266-9b95-a11410dd70a9.png)
+<p align="center"><b>Fig.2 Surface illuminated Area</p>
  
