@@ -74,9 +74,6 @@ A summary of operational requirements is given in the table below:
 ## Platform Selection
 
 Platform selection is crucial in ensuring that the sensor fulfils the operational requirements whilst providing seamless design philosophy and rich resource and community support. Being versed with Texas instruments Simplelink radios, CC1310 and CC1312, it was imperative to consider a device from same ecosystem. Having rich collaborative experience with experts on E2E forum was another aspect that played an important role in governing the eventual decision. Moreover, the software development kit for both devices uses same TI-RTOS and similar coding flow in their reference designs. 
-The specifications of AWR1642,its development board AWR1642BOOST and their impact on operational requirements are elaborated in the following table:
-
-
 It is appropriate at this stage to illustrate the components of an FMCW radar on chip system.
 
 <p align="center">
@@ -85,6 +82,7 @@ It is appropriate at this stage to illustrate the components of an FMCW radar on
 
 <p align="center"><b>Fig.2 Radar on Chip Block Diagram</p>
 
+The specifications of AWR1642,its development board AWR1642BOOST and their impact on operational requirements are elaborated in the following table:
 Effort was focused on development and implementation of a cheap, rugged and qualified product. The software programmable parameters offer reduced time to market by reducing development cycle. Besides, radar on chip architecture offers optimised performance in a small footprint. The micro strip patch antennae on the development board have a gain of 10.5 dBi. This multi-antennae solution can be exploited for angle of arrival estimation to achieve better altitude measurements against mountainous terrain.
 After much deliberation and thought process, Texas Instruments AWR1642 was finalised for its promising specifications and wide operating temperature range. . Product Datasheet of AWR1642 is provided in the repository for reference.
 
