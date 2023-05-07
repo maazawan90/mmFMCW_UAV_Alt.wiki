@@ -80,7 +80,7 @@ It is appropriate at this stage to illustrate the components of an FMCW radar on
   <img title="Fig.1 Radar on chip block diagram" src="https://user-images.githubusercontent.com/18481733/236611757-26308b4b-2fc4-4ca3-90bd-5851a6ac2005.png">
 </p>
 
-<p align="center"><b>Fig.2 Radar on Chip Block Diagram</p>
+<p align="center"><b>Fig.2 Block Diagram of FMCW Radar on Chip</p>
 
 The specifications of AWR1642,its development board AWR1642BOOST and their impact on operational requirements are elaborated in the following table:
 Effort was focused on development and implementation of a cheap, rugged and qualified product. The software programmable parameters offer reduced time to market by reducing development cycle. Besides, radar on chip architecture offers optimised performance in a small footprint. The micro strip patch antennae on the development board have a gain of 10.5 dBi. This multi-antennae solution can be exploited for angle of arrival estimation to achieve better altitude measurements against mountainous terrain.
