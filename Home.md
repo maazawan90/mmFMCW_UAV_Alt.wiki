@@ -99,7 +99,7 @@ RF | LNA | Low noise amplifier | 36 dB | Programmable with 2 dB steps
 RF | Antenna | Gain | 10.5 dBi |04 x MPA on AWR1642BOOST
 RF | Antenna | HPBW-Elevation | 30°  | ------//---------- 
 RF | Antenna | HPBW-Horizontal | 60°  | ------//----------
-RF | IF-Filter | Intermediate Frequency | 5MHz | Direct impact on max RF Range
+RF | IF-Filter | Intermediate Frequency | 5MHz | Direct impact on max RF Range,higher value implies ability to estimate long ranges
 Analog | LP-Filter | Low pass filter | >175KHz | Software Programmable,lower value implies ability to detect object at very short range
 Analog | ADC | Sampling rate and type | Complex 6.25MSPS | Complex Baseband architecture
 Digital | MSS | Master sub-system | 200MHz Clock | Controller for Medium Access Control and software flow
