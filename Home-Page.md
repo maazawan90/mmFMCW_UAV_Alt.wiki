@@ -79,7 +79,7 @@ Effort was focused on development and implementation of a cheap, rugged and qual
 After much deliberation and thought process, Texas Instruments AWR1642 was finalised for its promising specifications and wide operating temperature range. However, it must be noted here that AWR1843 offers better performance in long range applications. Comparative analysis with devices from same and different manufacturers have been deliberately skipped for now. Product Datasheet of AWR1642 is provided in the repository for reference.
 The specifications of AWR1642,its development board AWR1642BOOST and succinct remarks are elaborated in the following table:
 
-<html 
+
 <head>
 
 </head>
@@ -107,7 +107,8 @@ Digital | DSS | Digital sub-system | 600MHz Clock | C674 DSP for radar signal pr
 
 </body>
 
-</html>
+
+
 
 The impact of these specification on the performance of radar altimeter shall be discussed with reasonable detail in design section.
 
