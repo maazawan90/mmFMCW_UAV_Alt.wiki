@@ -140,9 +140,9 @@ The most important objective of radar altimeter design is maximising range and m
 <p align="center"><b>Fig.2 Illuminated Surface Area</p>
  
 <p align="center">
-  <img width="400" height="300" title="Fig.3 Grazing angle" src="https://user-images.githubusercontent.com/18481733/236699677-07961b2b-5739-47f5-befd-7ea547a28322.png">
+  <img width="300" height="200" title="Fig.3 Grazing angle" src="https://user-images.githubusercontent.com/18481733/236699677-07961b2b-5739-47f5-befd-7ea547a28322.png">
 </p>
 
-<p align="center"><b>Fig.2 Illuminated Surface Area</p>
+<p align="center"><b>Fig.3 Grazing angle</p>
  
 
