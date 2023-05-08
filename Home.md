@@ -147,7 +147,7 @@ where NRCS is the normalised RCS, also referred to as reflectivity index of a su
 
 <p align="center"><b>Fig.3 RCS vs Surface Type</p>
 
-MATLAB script can be referred from the the code section. It evaluates RCS values using the parameters mentioned above.Fig. 3 shows a comparison of RCS values from different surface types that an aircraft may experience in its landing profile. It can be observed that the dynamic range of values is very high with jagged and uneven surfaces likely to produce very high returns as compared to smooth surfaces. It can be seen in Fig. 4 that the standard deviation of surface height also plays an important role.
+MATLAB script(clutter.m) can be referred from the the code section. It evaluates RCS values using the parameters mentioned above.Fig. 3 shows a comparison of RCS values from different surface types that an aircraft may experience in its landing profile. It can be observed that the dynamic range of values is very high with jagged and uneven surfaces likely to produce very high returns as compared to smooth surfaces. It can be seen in Fig. 4 that the standard deviation of surface height also plays an important role.
 
 <p align="center">
   <img width="600" height="400" title="Fig.4 Standard deviation of surface" src="https://user-images.githubusercontent.com/18481733/236793546-5f4b706b-7cdd-4ab7-a1c2-f45afa3ad9b9.png">
