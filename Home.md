@@ -140,10 +140,11 @@ where NRCS is the normalised RCS, also referred to as reflectivity index of a su
 
 <p align="center"><b>Fig.2 Illuminated Surface Area</p>
  
+
 <p align="center">
-  <img width="300" height="200" title="Fig.3 Grazing angle" src="https://user-images.githubusercontent.com/18481733/236699677-07961b2b-5739-47f5-befd-7ea547a28322.png">
+  <img width="600" height="400" title="Fig.3 RCS vs Surface Type" src="https://user-images.githubusercontent.com/18481733/236789607-468627cd-dbc8-4714-91eb-d16bfe89d732.png">
 </p>
 
-<p align="center"><b>Fig.3 Grazing angle</p>
- 
-![image](https://user-images.githubusercontent.com/18481733/236789607-468627cd-dbc8-4714-91eb-d16bfe89d732.png)
+<p align="center"><b>Fig.3 RCS vs Surface Type</p>
+
+![image]()
