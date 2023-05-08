@@ -155,3 +155,7 @@ MATLAB script(clutter.m) can be referred from the the code section. It evaluates
 
 <p align="center"><b>Fig.4 Standard deviation of surface</p>
 
+## FMCW Chirp
+
+FMCW chirp is the heart of the radar altimeter. It is a technique that uses a continuously varying frequency signal "chirp" to determine the range of a target. The chirp signal is transmitted and then reflected off the target, and the reflected signal is mixed with the original signal to produce an intermediate frequency signal.
+The range of the target can be determined from the time delay between the transmitted and received signals. The range resolution, or the ability to distinguish between two closely spaced targets, is determined by the bandwidth of the chirp signal, where a wider bandwidth provides better range resolution. FMCW waveform design is the process of choosing the right set of parameters that best serve the purpose of fulfilling the operational requirements whilst keeping the hardware and physical limitations in consideration.
