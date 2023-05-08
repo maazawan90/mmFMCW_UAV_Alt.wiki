@@ -139,15 +139,15 @@ Radar cross section (RCS) is the measure of an object's ability to reflect elect
 
 In this application, target is surface of the earth. Just like any other target, surface of earth has an RCS as well. It is given by the mathematical expression:
 RCS= NRCS* area illuminated by radar antenna
-where NRCS is the normalised RCS, also referred to as reflectivity index of a surface. It is a function of grazing angle, surface type and operating frequency whilst area illuminated by radar antenna is a function of beam solid angle projection on the surface of ground. High value of half power beam width(HPBW) implies a larger illuminated area and subsequently higher value of RCS. Radiation pattern of AWR1642BOOST shows that HPBW Azimuth=60°and HPBW Elevation=30°. Since the radar antenna is looking straight down, the grazing angle was taken to be 90°. The maximum altitude to measured as given in the operational requirements is 150m(~500ft).
+where NRCS is the normalised RCS, also referred to as reflectivity index of a surface. It is a function of grazing angle, surface type and operating frequency whilst area illuminated by radar antenna is a function of beam solid angle projection on the surface of ground. High value of half power beam width(HPBW) implies a larger illuminated area and subsequently higher value of RCS. Radiation pattern of AWR1642BOOST shows that HPBW Azimuth=60°(π/3) and HPBW Elevation=30°(π/6). Since the radar antenna is looking straight down, the grazing angle was taken to be 90°. The maximum altitude to measured as given in the operational requirements is 150m(~500ft). Radiation pattern form the microstrip patch antennas is attached in the code repo.
 
 <p align="center">
-  <img width="600" height="400" title="Fig.3 RCS vs Surface Type" src="https://user-images.githubusercontent.com/18481733/236789607-468627cd-dbc8-4714-91eb-d16bfe89d732.png">
+  <img width="600" height="400" title="Fig.3 RCS vs Surface Type" src="https://user-images.githubusercontent.com/18481733/236797566-724c0c9c-0397-4d4b-956a-415a60771837.png">
 </p>
 
 <p align="center"><b>Fig.3 RCS vs Surface Type</p>
 
-Fig. 3 shows a comparison of RCS values from different surface types that an aircraft may experience in its landing profile. It can be observed that the dynamic range of values is very high with jagged and uneven surfaces are likely to produce very high returns as compared to smooth surfaces. It can be seen in Fig. 4 that the standard deviation of surface height also plays an important role.
+MATLAB script can be referred from the the code section. It evaluates RCS values using the parameters mentioned above.Fig. 3 shows a comparison of RCS values from different surface types that an aircraft may experience in its landing profile. It can be observed that the dynamic range of values is very high with jagged and uneven surfaces likely to produce very high returns as compared to smooth surfaces. It can be seen in Fig. 4 that the standard deviation of surface height also plays an important role.
 
 <p align="center">
   <img width="600" height="400" title="Fig.4 Standard deviation of surface" src="https://user-images.githubusercontent.com/18481733/236793546-5f4b706b-7cdd-4ab7-a1c2-f45afa3ad9b9.png">
