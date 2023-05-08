@@ -129,17 +129,17 @@ It is recommended that product developers with little background in radar system
 Design of mmwave radar altimeter is centred around orchestrating the FMCW waveform that achieves the desired operation. Choice of millimetre wavelength for the target application indirectly affects the range resolution by virtue of more band available at such high frequencies. The relatively lower frequency bands including but not limited to S-band(2-4GHz) or C-band(4-8GHz) are busy and allocated for dedicated use by competent authorities in respective countries. Federal communications commission is one such authority operating in USA. As mentioned in the device specifications, the operating bandwidth may be chosen to be between 76 to 77 GHz or 77 to 81 GHz. It is evident that the latter is a better candidate for use since this bandwidth referred to as the chirp bandwidth is inversely proportional to range resolution of an FMCW radar.
 The most important objective of radar altimeter design is maximising range and minimising the range resolution. This section will cover the bottlenecks, correlations and the mathematical expressions governing these two design parameters. 
 ## Radar Cross Section
-Radar cross section (RCS) is the measure of an object's ability to reflect electromagnetic waves back to the radar receiver. It plays a key role in ability of a radar to detect a target object. In this application, target is the surface of the earth. Just like any other target, surface of earth has an RCS as well. It is given by the mathematical expression:
-
-RCS= NRCS* area illuminated by radar antenna
-where NRCS is the normalised RCS, also referred to as reflectivity index of a surface. It is a function of grazing angle, surface type and operating frequency whilst area illuminated by radar antenna is a function of beam solid angle projection on the surface of ground. High value of half power beam width(HPBW) implies a larger illuminated area and subsequently higher value of RCS. Radiation pattern of AWR1642BOOST shows that HPBW Azimuth=60°and HPBW Elevation=30°. Since the radar antenna is looking straight down, the grazing angle was taken to be 90°. The maximum altitude to measured as given in the operational requirements is 150m(~500ft).
+Radar cross section (RCS) is the measure of an object's ability to reflect electromagnetic waves back to the radar receiver. It plays a key role in ability of a radar to detect a target object. 
 
 <p align="center">
   <img width="400" height="300" title="Fig.2 Illuminated surface area" src="https://user-images.githubusercontent.com/18481733/236699631-ee15947f-aa9d-4e9b-aaf9-857a368cdc32.png">
 </p>
 
 <p align="center"><b>Fig.2 Illuminated Surface Area</p>
- 
+
+In this application, target is surface of the earth. Just like any other target, surface of earth has an RCS as well. It is given by the mathematical expression:
+RCS= NRCS* area illuminated by radar antenna
+where NRCS is the normalised RCS, also referred to as reflectivity index of a surface. It is a function of grazing angle, surface type and operating frequency whilst area illuminated by radar antenna is a function of beam solid angle projection on the surface of ground. High value of half power beam width(HPBW) implies a larger illuminated area and subsequently higher value of RCS. Radiation pattern of AWR1642BOOST shows that HPBW Azimuth=60°and HPBW Elevation=30°. Since the radar antenna is looking straight down, the grazing angle was taken to be 90°. The maximum altitude to measured as given in the operational requirements is 150m(~500ft).
 
 <p align="center">
   <img width="600" height="400" title="Fig.3 RCS vs Surface Type" src="https://user-images.githubusercontent.com/18481733/236789607-468627cd-dbc8-4714-91eb-d16bfe89d732.png">
@@ -147,4 +147,11 @@ where NRCS is the normalised RCS, also referred to as reflectivity index of a su
 
 <p align="center"><b>Fig.3 RCS vs Surface Type</p>
 
-![image]()
+Fig. 3 shows a comparison of RCS values from different surface types that an aircraft may experience in its landing profile. It can be observed that the dynamic range of values is very high with jagged and uneven surfaces are likely to produce very high returns as compared to smooth surfaces. It can be seen in Fig. 4 that the standard deviation of surface height also plays an important role.
+
+<p align="center">
+  <img width="600" height="400" title="Fig.4 Standard deviation of surface" src="https://user-images.githubusercontent.com/18481733/236793546-5f4b706b-7cdd-4ab7-a1c2-f45afa3ad9b9.png">
+</p>
+
+<p align="center"><b>Fig.4 Standard deviation of surface</p>
+
