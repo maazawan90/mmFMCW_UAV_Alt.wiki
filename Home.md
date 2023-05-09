@@ -174,10 +174,10 @@ The range of the target can be determined from the time delay between the transm
 
 Understanding the relationships between the FMCW chirp configuration and system performance parameters helps in selecting the right chirp
 configurations. TI mmwave radar devices such as the AWR1642 provide large flexibility in configuring chirp parameters and also allow multiple chirp configurations in a single frame. The timing parameters are accurately controlled by the digital timing engine and a built-in radio processor without heavy real-time software interference. Key chirp parameters as highlighted in Fig.5 include frequency slope and ADC sampling time, their product governs the sweep bandwidth also known as the chirp bandwidth. Total chirp time includes the time it takes to start the ADC, actual ADC ON time and idle time before the next chirp cycle is initiated. A longer start time yields better chirp quality since PLL gets more time to settle. 
-The basic working principle for target detection as already mentioned is sending an FMCW chirp from the transmitter and mixing it with reflected signal to yield an IF signal. Value of this IF signal is a function of distance of target from the radar.
+The basic working principle for target detection as already mentioned is sending an FMCW chirp from the transmitter and mixing it with reflected signal to yield an IF signal. Value of this IF signal is a function of distance of target from the radar. Fig. 7 elaborates generation of IF when FMCW chirp is reflected from a single object. In the event of multiple objects present in the radar field of view,a unique IF value shall be generated from each object, provided each object is separated by a distance greater than the range resolution. 
  
 <p align="center">
-  <img width="350" height="450" title="Fig.7 Intermediate Frequency Generation" src="https://user-images.githubusercontent.com/18481733/237038331-300bbb89-d5bb-4f02-b83c-2b54c4885f03.png">
+  <img width="350" height="450" title="Fig.7 IF generation off single target" src="https://user-images.githubusercontent.com/18481733/237038331-300bbb89-d5bb-4f02-b83c-2b54c4885f03.png">
 </p>
 
-<p align="center"><b>Fig.7 Intermediate Frequency Generation</p>
+<p align="center"><b>Fig.7 IF generation off single target</p>
