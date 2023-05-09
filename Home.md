@@ -222,3 +222,16 @@ The other aspect associated with achieving the required operational range is abi
 
 $$Range_{\text{max}} = \left(\frac{\sigma \times P_{\text{t}} \times G_{\text{t}} \times G_{\text{r}} \times \lambda^2 \times T_{\text{meas}}}{\left(4 \pi\right)^3 \times \text{SNR}_{\text{min}} \times k \times T \times F}\right)^{\frac{1}{4}}$$
 
+Monostatic Radar=> G<sub>t</sub>=G<sub>r</sub>=10.5 dBi
+
+λ= 3.81mm(freq=78.5GHz)
+
+σ= 486m<sup>2</sup> with reflectivity index of farm from the graph in RCS section
+
+F=Noise Figure=15dB(Datasheet)
+
+k= Boltzmann’s constant
+
+T= temperature in kelvin=333K(60C)
+
+Tmeas= 4.8ms
