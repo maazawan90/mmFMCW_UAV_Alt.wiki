@@ -158,11 +158,19 @@ MATLAB script(clutter.m) can be referred from the the code section. It evaluates
 ## FMCW Chirp
 
 FMCW chirp is the heart of the radar altimeter. It is a technique that uses a continuously varying frequency signal "chirp" to determine the range of a target. The chirp signal is transmitted and then reflected off the target, and the reflected signal is mixed with the original signal to produce an intermediate frequency signal.
-The range of the target can be determined from the time delay between the transmitted and received signals. The range resolution, or the ability to distinguish between two closely spaced targets, is determined by the bandwidth of the chirp signal, where a wider bandwidth provides better range resolution. FMCW waveform design is the process of choosing the right set of parameters that best serve the purpose of fulfilling the operational requirements whilst keeping the hardware and physical limitations in consideration.
+
 <p align="center">
-  <img width="600" height="400" title="Fig.5 Typical FMCW Chirp" src="https://user-images.githubusercontent.com/18481733/237020235-5b60bfda-392a-4d65-b65e-5f804496c32a.png">
+  <img width="400" height="300" title="Fig.5 FMCW Chirp, Time Domain" src="https://user-images.githubusercontent.com/18481733/237030390-7b8cae15-9f68-4993-8416-f96cc9f99401.png">
 </p>
 
-<p align="center"><b>Fig.5 Typical FMCW Chirp</p>
+<p align="center"><b>Fig.5 FMCW Chirp, Time Domain</p>
 
+The range of the target can be determined from the time delay between the transmitted and received signals. The range resolution, or the ability to distinguish between two closely spaced targets, is determined by the bandwidth of the chirp signal, where a wider bandwidth provides better range resolution. FMCW waveform design is the process of choosing the right set of parameters that best serve the purpose of fulfilling the operational requirements whilst keeping the hardware and physical limitations in consideration.
+<p align="center">
+  <img width="600" height="400" title="Fig.6 Typical FMCW Chirp Parameters" src="https://user-images.githubusercontent.com/18481733/237020235-5b60bfda-392a-4d65-b65e-5f804496c32a.png">
+</p>
 
+<p align="center"><b>Fig.6 Typical FMCW Chirp Parameters</p>
+
+Understanding the relationships between the FMCW chirp configuration and system performance parameters helps in selecting the right chirp
+configurations. TI mmwave radar devices such as the AWR1642 provide large flexibility in configuring chirp parameters and also allow multiple chirp configurations in a single frame. The timing parameters are accurately controlled by the digital timing engine and a built-in radio processor without heavy real-time software interference. Key chirp parameters as highlighted in Fig.5 include frequency slope and ADC sampling time, their product governs the sweep bandwidth also known as the chirp bandwidth. Total chirp time includes the time it takes to start the ADC, actual ADC ON time and idle time before the next chirp cycle is initiated. A longer start time yields better chirp quality since PLL gets more time to settle. The recommended value for application specific use may be referred from the TI application report "SWRA553A" for detailed insight.
