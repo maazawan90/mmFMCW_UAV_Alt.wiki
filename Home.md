@@ -177,7 +177,7 @@ configurations. TI mmwave radar devices such as the AWR1642 provide large flexib
 The basic working principle for target detection as already mentioned is sending an FMCW chirp from the transmitter and mixing it with reflected signal to yield an IF signal. Value of this IF signal is a function of distance of target from the radar.
  
 <p align="center">
-  <img width="300" height="500" title="Fig.6 Typical FMCW Chirp Parameters" src="https://user-images.githubusercontent.com/18481733/237038331-300bbb89-d5bb-4f02-b83c-2b54c4885f03.png">
+  <img width="350" height="450" title="Fig.7 Intermediate Frequency Generation" src="https://user-images.githubusercontent.com/18481733/237038331-300bbb89-d5bb-4f02-b83c-2b54c4885f03.png">
 </p>
 
-<p align="center"><b>Fig.6 Typical FMCW Chirp Parameters</p>
+<p align="center"><b>Fig.7 Intermediate Frequency Generation</p>
