@@ -185,7 +185,11 @@ IF signal can be observed as a constant value, imagine a sinusoidal signal in ti
 
 Using the mathematical equation of a straight line; y=mx+c, equations of both lines and their difference can be estimated. The slope of parallel lines is the same and represented as 'S'. The x-intercept of the reflected signal is τ as explained above.
 Considering the transmitted signal starts at time t=0, its equation is given by y₁ = Sx ⇒ y = 0 for x=0, therefore c₁ = 0.
+
 The y-intercept of the received signal is not known, we can use the x-intercept to calculate the value of the y-intercept, c₂. Putting y₂=0 in the equation yields c₂ = -Sτ.
+
 Using the value of c₂ to generate the equation of the line, y₂ = Sx + (-Sτ) = Sx - Sτ.
+
 The difference in equations is now given by: y₁-y₂ -  = (Sx)-(Sx - Sτ) =Sτ.
+
 This constant value of IF = Sτ is a function of the slope of the chirp and the round time delay τ
