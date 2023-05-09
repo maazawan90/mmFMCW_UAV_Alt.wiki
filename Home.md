@@ -157,7 +157,7 @@ MATLAB script(clutter.m) can be referred from the the code section. It evaluates
 
 ## FMCW Chirp
 
-FMCW chirp is the heart of the radar altimeter. It is a technique that uses a continuously varying frequency signal "chirp" to determine the range of a target. The chirp signal is transmitted and then reflected off the target, and the reflected signal is mixed with the original signal to produce an intermediate frequency signal.
+FMCW chirp is the heart of the radar altimeter. It is a technique that uses a continuously varying frequency signal "chirp" to determine the range of a target. The chirp signal is transmitted and then reflected off the target, and the reflected signal is mixed with the original signal to produce an intermediate frequency signal. Fig.5 shows a time domain representation of an FMCW chirp with frequency increasing in time. Ensuing text is a summary apropos basic working principle of an FMCW radar and associated chirp parameters. The documents contain detail on velocity and angle of arrival estimation as well however our application is focused on only the range estimation aspect. To cater our specific needs, effort has been made to succinctly put forth the crux of the matter and absolve the reader of complex mathematics and long reading exercises. For more enthusiastic developers, deep insights can be found in TI application notes "The fundamentals of millimetre wave radar sensors" and "Programming Chirp Parameters in TI Radar Devices" may be referred, a copy of both can be found in this repository for the sake of completeness.
 
 <p align="center">
   <img width="400" height="300" title="Fig.5 FMCW Chirp, Time Domain" src="https://user-images.githubusercontent.com/18481733/237030390-7b8cae15-9f68-4993-8416-f96cc9f99401.png">
@@ -173,4 +173,11 @@ The range of the target can be determined from the time delay between the transm
 <p align="center"><b>Fig.6 Typical FMCW Chirp Parameters</p>
 
 Understanding the relationships between the FMCW chirp configuration and system performance parameters helps in selecting the right chirp
-configurations. TI mmwave radar devices such as the AWR1642 provide large flexibility in configuring chirp parameters and also allow multiple chirp configurations in a single frame. The timing parameters are accurately controlled by the digital timing engine and a built-in radio processor without heavy real-time software interference. Key chirp parameters as highlighted in Fig.5 include frequency slope and ADC sampling time, their product governs the sweep bandwidth also known as the chirp bandwidth. Total chirp time includes the time it takes to start the ADC, actual ADC ON time and idle time before the next chirp cycle is initiated. A longer start time yields better chirp quality since PLL gets more time to settle. The recommended value for application specific use may be referred from the TI application report "SWRA553A" for detailed insight.
+configurations. TI mmwave radar devices such as the AWR1642 provide large flexibility in configuring chirp parameters and also allow multiple chirp configurations in a single frame. The timing parameters are accurately controlled by the digital timing engine and a built-in radio processor without heavy real-time software interference. Key chirp parameters as highlighted in Fig.5 include frequency slope and ADC sampling time, their product governs the sweep bandwidth also known as the chirp bandwidth. Total chirp time includes the time it takes to start the ADC, actual ADC ON time and idle time before the next chirp cycle is initiated. A longer start time yields better chirp quality since PLL gets more time to settle. 
+The basic working principle for target detection as already mentioned is sending an FMCW chirp from the transmitter and mixing it with reflected signal to yield an IF signal. Value of this IF signal is a function of distance of target from the radar.
+ 
+<p align="center">
+  <img width="300" height="500" title="Fig.6 Typical FMCW Chirp Parameters" src="https://user-images.githubusercontent.com/18481733/237038331-300bbb89-d5bb-4f02-b83c-2b54c4885f03.png">
+</p>
+
+<p align="center"><b>Fig.6 Typical FMCW Chirp Parameters</p>
