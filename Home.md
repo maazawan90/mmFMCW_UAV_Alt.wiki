@@ -185,9 +185,9 @@ IF signal can be observed as a constant value, imagine a sinusoidal signal in ti
 
 Considering the transmitted signal starts at time t=0, its equation is given by y₁ = Sx ⇒ y = 0 for x=0, therefore c₁ = 0.
 
-The y-intercept of the received signal is not known, we can use the x-intercept to calculate the value of the y-intercept, c₂. Putting y₂=0 in the 
+The y-intercept of the received signal is not known, we can use the x-intercept to calculate the value of the y-intercept, c₂. 
 
-equation yields c₂ = -Sτ.
+Putting y₂=0 in the equation yields c₂ = -Sτ.
 
 Using the value of c₂ to generate the equation of the line, y₂ = Sx + (-Sτ) = Sx - Sτ.
 
