@@ -202,11 +202,15 @@ The maximum range depends on bandwidth of IF filter and slope of FMCW chirp. Fur
 
 Range<sub>max</sub> = IF<sub>max</sub> × c / 2S
 where IF is maximum IF bandwidth supported by hardware, c is speed of light and S is slope of transmitted signal
-Range<sub>resolution</sub> = c / 2B
-where B is bandwidth of chirp and given by:
-B=chirp duration x chirp slope
-For a maximum range and resolution of 150 m and 10 cm respectively, since the IF bandwidth of 5 MHz as per data sheet of AWR1642, slope must be limited to 5MHz/µS to keep the range requirement intact. It must be noted here that the required chirp bandwidth of 1.5 GHz is mandatory to achieve the range resolution. The small value of slope must be compensated by a longer duration of chirp. A larger observation window or ADC ON time has benefits in terms of reduced noise floor but at the cost of reduced performance for doppler estimation. The focus of this research has been only on range estimation given its application in altitude measurement so any parameter that may lead to compromise in other aspects of radar sensor have been neglected. Plugging the values of IF and slope yields maximum range of 
 
+Resolution = c / 2B
+where B is bandwidth of chirp and given by:
+
+B=chirp duration x chirp slope
+
+For a maximum range and resolution of 150 m and 10 cm respectively, since the IF bandwidth of 5 MHz as per data sheet of AWR1642, slope must be limited to 5 MHz/µS to keep the range requirement intact. It must be noted here that the required chirp bandwidth of 1.5 GHz is mandatory to achieve the range resolution. The small value of slope must be compensated by a longer duration of chirp. A larger observation window or ADC ON time has benefits in terms of reduced noise floor but at the cost of reduced performance for doppler estimation. The focus of this research has been only on range estimation given its application in altitude measurement so any parameter that may lead to compromise in other aspects of radar sensor have been neglected. Plugging the values of IF, slope and duration yield a maximum range of 150 m and 10cm respectively:
+Range<sub>max</sub> = 5e6 x 3e8/2*5e12=150m
+Resolution = 3e8/2*1.5e9=10cm
 
 
 
