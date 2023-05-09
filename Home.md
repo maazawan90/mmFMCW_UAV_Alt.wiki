@@ -198,7 +198,11 @@ This constant value of IF = Sτ is a function of the slope of the chirp and the 
 ## Range and Range Resolution
 Now that the basic working principle has been illustrated along with need for understanding the FMCW parameters and their correlation with operational requirements, it is imperative that these parameters may be finalised for specific use case. The operational requirements as already elaborated will derive the values of these parameters within the limitations of the device AWR1642. 
 Radar altimeters rely on two key metrics for their performance: detection range and range resolution. Detection range refers to the distance over which a radar sensor can detect objects, while range resolution is the ability to distinguish between two closely spaced objects. Achieving the desired performance metrics for a radar altimeter requires careful consideration of the design parameters. In the following section, we will discuss the rationale for selecting the appropriate design parameters to meet the desired performance criteria.
-The maximum range is given by; Rangemax = IFmax × C / 2S
+The maximum range is given by:
+
+Range<sub>max</sub> = IF<sub>max</sub> × c / (2S)
+where IF=Maximum IF bandwidth supported, c=Speed of light and S=Slope of transmitted signal
+Range_{max} = \frac{IF_{max} \cdot C}{2S}
 
 
 
