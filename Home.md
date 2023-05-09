@@ -200,8 +200,9 @@ Now that the basic working principle has been illustrated along with need for un
 Radar altimeters rely on two key metrics for their performance: detection range and range resolution. Detection range refers to the distance over which a radar sensor can detect objects, while range resolution is the ability to distinguish between two closely spaced objects. Achieving the desired performance metrics for a radar altimeter requires careful consideration of the design parameters. In the following section, we will discuss the rationale for selecting the appropriate design parameters to meet the desired performance criteria.
 The maximum range depends on bandwidth of IF filter and slope of FMCW chirp. Furthermore, the signal received after reflection from the object should be strong enough to be detected by the receiver. Round trip delay also referred to as time of flight τ for a very distant object is large enough to generate an IF value that cannot be processed by the IF filter. Slope of chirp is the second parameter that governs the maximum range. It is important to note that slope also plays an important role in range resolution because chirp bandwidth is product of its slope and duration. Since the maximum value of IF filter bandwidth is hardware limited and rightfully stretched to device limits, it trickles down to a careful compromise of slope and duration. The mathematical expressions for range and resolution are given by:
 
-Range<sub>max</sub> = IF<sub>max</sub> × c / 2S
-where IF is maximum IF bandwidth supported by hardware, c is speed of light and S is slope of transmitted signal
+$$Range_{\text{max}} = \frac{IF_{\text{max}} \times c}{2 \times S}$$
+
+where IF<sub>max</sub> is maximum IF bandwidth supported by hardware, c is speed of light and S is slope of transmitted signal
 
 Resolution = c / 2B
 where B is bandwidth of chirp and given by:
@@ -210,13 +211,13 @@ B=chirp duration x chirp slope
 
 For a maximum range and resolution of 150 m and 10 cm respectively, since the IF bandwidth of 5 MHz as per data sheet of AWR1642, slope must be limited to 5 MHz/µS to keep the range requirement intact. It must be noted here that the required chirp bandwidth of 1.5 GHz is mandatory to achieve the range resolution. The small value of slope must be compensated by a longer duration of chirp. A larger observation window or ADC ON time has benefits in terms of reduced noise floor but at the cost of reduced performance for doppler estimation. The focus of this research has been only on range estimation given its application in altitude measurement so any parameter that may lead to compromise in other aspects of radar sensor have been neglected. Plugging the values of IF, slope and duration yield a maximum range of 150 m and 10 cm respectively:
 
-Range<sub>max</sub> = 5e6 x 3e8/2x5e12 = 150m
+$$Range_{\text{max}} = \frac{5 \times 10^6 \times 3 \times 10^8}{2 \times 5 \times 10^{12}}=150 m $$
 
-Resolution = 3e8/2x1.5e9=10cm
+$$Resolution = \frac{3 \times 10^8}{(2 \times 1.5 \times 10^9)}=10 cm$$
 
 At this stage, it is appropriate to highlight that this value of resolution assumes that frequency resolution of the system is catered in the DSP section. Detailed discussion on frequency resolution and range bins shall be included in DSP section of this research text.
 
 The other aspect associated with achieving the required operational range is ability of a radar receiver to detect a signal reflected from an object of interest against thermal noise and interference. For the sake of keeping the calculation simple and straightforward, noise floor is interchangeably used with thermal noise and any inadvertent or intentional interference have been neglected and kept beyond the scope of this research at this stage in time.  Electromagnetic radiations are subject to free space propagation loss as they traverse through the medium. The returned signal power and associated range can be explained using the radar range equation for a mono-static radar. A mono-static radar has transmit and receive antennas at the same platform. The equation for max range is a rearranged form of radar range equation and is given by:
 
-$$R_{\text{max}} = \left(\frac{\sigma \times P_{\text{t}} \times G_{\text{t}} \times G_{\text{r}} \times \lambda^2 \times T_{\text{meas}}}{\left(4 \pi\right)^3 \times \text{SNR}_{\text{min}} \times k \times T \times F}\right)^{\frac{1}{4}}$$
+$$Range_{\text{max}} = \left(\frac{\sigma \times P_{\text{t}} \times G_{\text{t}} \times G_{\text{r}} \times \lambda^2 \times T_{\text{meas}}}{\left(4 \pi\right)^3 \times \text{SNR}_{\text{min}} \times k \times T \times F}\right)^{\frac{1}{4}}$$
 
