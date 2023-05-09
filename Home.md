@@ -198,11 +198,15 @@ This constant value of IF = Sτ is a function of the slope of the chirp and the 
 ## Range and Range Resolution
 Now that the basic working principle has been illustrated along with need for understanding the FMCW parameters and their correlation with operational requirements, it is imperative that these parameters may be finalised for specific use case. The operational requirements as already elaborated will derive the values of these parameters within the limitations of the device AWR1642. 
 Radar altimeters rely on two key metrics for their performance: detection range and range resolution. Detection range refers to the distance over which a radar sensor can detect objects, while range resolution is the ability to distinguish between two closely spaced objects. Achieving the desired performance metrics for a radar altimeter requires careful consideration of the design parameters. In the following section, we will discuss the rationale for selecting the appropriate design parameters to meet the desired performance criteria.
-The maximum range depends on bandwidth of IF filter and slope of FMCW chirp. Furthermore, the signal received after reflection from the object should be strong enough to be detected by the receiver. Round trip delay also referred to as time of flight τ for a very distant object is large enough to generate an IF value that cannot be processed by the IF filter. Besides, slope of chirp should not be large enough  
+The maximum range depends on bandwidth of IF filter and slope of FMCW chirp. Furthermore, the signal received after reflection from the object should be strong enough to be detected by the receiver. Round trip delay also referred to as time of flight τ for a very distant object is large enough to generate an IF value that cannot be processed by the IF filter. Slope of chirp is the second parameter that governs the maximum range. It is important to note that slope also plays an important role in range resolution because chirp bandwidth is product of its slope and duration. Since the maximum value of IF filter bandwidth is hardware limited and rightfully stretched to device limits, it trickles down to a careful compromise of slope and duration. The mathematical expressions for range and resolution are given by:
 
-Range<sub>max</sub> = IF<sub>max</sub> × c / (2S)
-where IF=Maximum IF bandwidth supported, c=Speed of light and S=Slope of transmitted signal
-IF value for AWR1642 is 5MHz so the only 
+Range<sub>max</sub> = IF<sub>max</sub> × c / 2S
+where IF is maximum IF bandwidth supported by hardware, c is speed of light and S is slope of transmitted signal
+Range<sub>resolution</sub> = c / 2B
+where B is bandwidth of chirp and given by:
+B=chirp duration x chirp slope
+For a maximum range and resolution of 150 m and 10 cm respectively, since the IF bandwidth of 5 MHz as per data sheet of AWR1642, slope must be limited to 5MHz/µS to keep the range requirement intact. It must be noted here that the required chirp bandwidth of 1.5 GHz is mandatory to achieve the range resolution. The small value of slope must be compensated by a longer duration of chirp. A larger observation window or ADC ON time has benefits in terms of reduced noise floor but at the cost of reduced performance for doppler estimation. The focus of this research has been only on range estimation given its application in altitude measurement so any parameter that may lead to compromise in other aspects of radar sensor have been neglected. Plugging the values of IF and slope yields maximum range of 
+
 
 
 
