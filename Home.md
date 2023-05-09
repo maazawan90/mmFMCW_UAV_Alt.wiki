@@ -218,6 +218,5 @@ At this stage, it is appropriate to highlight that this value of resolution assu
 
 The other aspect associated with achieving the required operational range is ability of a radar receiver to detect a signal reflected from an object of interest against thermal noise and interference. For the sake of keeping the calculation simple and straightforward, noise floor is interchangeably used with thermal noise and any inadvertent or intentional interference have been neglected and kept beyond the scope of this research at this stage in time.  Electromagnetic radiations are subject to free space propagation loss as they traverse through the medium. The returned signal power and associated range can be explained using the radar range equation for a mono-static radar. A mono-static radar has transmit and receive antennas at the same platform. The equation for max range is a rearranged form of radar range equation and is given by:
 
-<p align="center">
-  <img width="350" height="450" title="" src="https://github.com/maazawan90/mmFMCW_UAV_Alt/assets/18481733/1f26da15-abe5-4f53-a28f-dc6872281c08">
-</p>
+$$R_{\text{max}} = \left(\frac{P_{\text{t}} \times G_{\text{t}} \times G_{\text{r}} \times \lambda^2 \times \sigma \times T_{\text{meas}}}{4^3 \times \pi^3 \times \text{SNR}_{\text{min}} \times k \times T \times F}\right)^{\frac{1}{4}}$$
+
