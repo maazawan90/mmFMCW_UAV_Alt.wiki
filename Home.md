@@ -204,12 +204,13 @@ $$Range_{\text{max}} = \frac{IF_{\text{max}} \times c}{2 \times S}$$
 
 where IF<sub>max</sub> is maximum IF bandwidth supported by hardware, c is speed of light and S is slope of transmitted signal
 
-Resolution = c / 2B
-where B is bandwidth of chirp and given by:
+$$Resolution  = \frac{c}{2 \times B}$$
 
-B=chirp duration x chirp slope
+where c is speed of light and B is bandwidth of chirp and given by:
 
-For a maximum range and resolution of 150 m and 10 cm respectively, since the IF bandwidth of 5 MHz as per data sheet of AWR1642, slope must be limited to 5 MHz/µS to keep the range requirement intact. It must be noted here that the required chirp bandwidth of 1.5 GHz is mandatory to achieve the range resolution. The small value of slope must be compensated by a longer duration of chirp. A larger observation window or ADC ON time has benefits in terms of reduced noise floor but at the cost of reduced performance for doppler estimation. The focus of this research has been only on range estimation given its application in altitude measurement so any parameter that may lead to compromise in other aspects of radar sensor have been neglected. Plugging the values of IF, slope and duration yield a maximum range of 150 m and 10 cm respectively:
+$$B  = \text{Chirp duration}\times \text{Chirp slope}$$
+
+For a maximum range and resolution of 150m and 10cm respectively, since the IF bandwidth of 5 MHz as per data sheet of AWR1642, slope must be limited to 5 MHz/µS to keep the range requirement intact. It must be noted here that the required chirp bandwidth of 1.5 GHz is mandatory to achieve the range resolution. The small value of slope must be compensated by a longer duration of chirp. A larger observation window or ADC ON time has benefits in terms of reduced noise floor but at the cost of reduced performance for doppler estimation. The focus of this research has been only on range estimation given its application in altitude measurement so any parameter that may lead to compromise in other aspects of radar sensor have been neglected. Plugging the values of IF, slope and duration yield a maximum range of 150m and 10cm respectively:
 
 $$Range_{\text{max}} = \frac{5 \times 10^6 \times 3 \times 10^8}{2 \times 5 \times 10^{12}}=150 m $$
 
