@@ -222,13 +222,13 @@ The other aspect associated with achieving the required operational range is abi
 
 $$Range_{\text{max}} = \left(\frac{\sigma \times P_{\text{t}} \times G_{\text{t}} \times G_{\text{r}} \times \lambda^2 \times T_{\text{meas}}}{\left(4 \pi\right)^3 \times \text{SNR}_{\text{min}} \times k \times T \times F}\right)^{\frac{1}{4}}$$
 
-Radar receiver sensitivity is the threshold of a radar system to detect weak signals. In practical systems, the reflected signal from an object should be strong enough compared to the noise floor for accurate detection. Integrating chirps to increase the observation window averages out thermal noise due to its random nature, leading to an improved signal-to-noise ratio (SNR). T<sub>meas</sub> is product of number of chirps and duration of single chirp. Observation window has direct implications on signal processing metrics. FFT and DSP algorithms are performed frame by frame and an update rate requirement of 50 Hz demands complete process from signal transmission to point cloud generation and data parsing be complete in 20ms. As a starting scenario of single Tx and Rx antenna, number of chirps is kept at a moderate value of 16. This value may be subject to revision after carefully observing the performance metrics of DSP chain in the presence of multiple transmit and receive antennas. We now proceed with calculation of minimum value of SNR using the radar range equation with following parameters.
+Radar receiver sensitivity is the threshold of a radar system to detect weak signals. In practical systems, the reflected signal from an object should be strong enough compared to the noise floor for accurate detection. Integrating chirps to increase the observation window averages out thermal noise due to its random nature, leading to an improved signal-to-noise ratio (SNR). T<sub>meas</sub> is product of number of chirps and duration of single chirp. Observation window has direct implications on signal processing metrics. FFT and DSP algorithms are performed frame by frame and an update rate requirement of 50 Hz demands complete process from signal transmission to point cloud generation and data parsing be complete in 20ms. As a starting scenario of single Tx and Rx antenna, number of chirps is kept at a moderate value of 16. This value may be subject to revision after carefully observing the performance metrics of DSP chain in the presence of multiple transmit and receive antennas. We now proceed with calculation of minimum value of SNR using the radar range equation with following parameters:
 
 Monostatic Radar=> G<sub>t</sub>=G<sub>r</sub>=10.5 dBi(AWR1642BOOST Development Kit)
 
-λ= 3.81mm for freq=78.5GHz(Upper limit considered from 77-78.5GH, given chirp BW of 1.5GHz)
+λ=Wavelength is 3.81mm for a frequency of 78.5GHz, which is the upper limit of the considered range (77-78.5GHz) with a chirp bandwidth of 1.5GHz
 
-σ=1093m<sup>2</sup> with reflectivity index of surface type "farm" from the graph in RCS section
+σ=1093m<sup>2</sup>, RCS of the farm surface is from the respective graph in the RCS section
 
 F=Noise Figure=15dB(Datasheet of AWR1642)
 
