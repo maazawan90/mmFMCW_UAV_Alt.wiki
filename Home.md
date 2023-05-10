@@ -222,16 +222,18 @@ The other aspect associated with achieving the required operational range is abi
 
 $$Range_{\text{max}} = \left(\frac{\sigma \times P_{\text{t}} \times G_{\text{t}} \times G_{\text{r}} \times \lambda^2 \times T_{\text{meas}}}{\left(4 \pi\right)^3 \times \text{SNR}_{\text{min}} \times k \times T \times F}\right)^{\frac{1}{4}}$$
 
-Monostatic Radar=> G<sub>t</sub>=G<sub>r</sub>=10.5 dBi
+Radar receiver sensitivity is the threshold of a radar system to detect weak signals. In practical systems, the reflected signal from an object should be strong enough compared to the noise floor for accurate detection. Integrating chirps to increase the observation window averages out thermal noise due to its random nature, leading to an improved signal-to-noise ratio (SNR). T<sub>meas</sub> is product of number of chirps and duration of single chirp. Observation window has direct implications on signal processing metrics. FFT and DSP algorithms are performed frame by frame and an update rate requirement of 50 Hz demands complete process from signal transmission to point cloud generation and data parsing be complete in 20ms. As a starting scenario of single Tx and Rx antenna, number of chirps is kept at a moderate value of 16. This value may be subject to revision after carefully observing the performance metrics of DSP chain in the presence of multiple transmit and receive antennas. We now proceed with calculation of minimum value of SNR using the radar range equation with following parameters.
 
-λ= 3.81mm(freq=78.5GHz)
+Monostatic Radar=> G<sub>t</sub>=G<sub>r</sub>=10.5 dBi(AWR1642BOOST Development Kit)
 
-σ= 486m<sup>2</sup> with reflectivity index of farm from the graph in RCS section
+λ= 3.81mm for freq=78.5GHz(Upper limit considered from 77-78.5GH, given chirp BW of 1.5GHz)
 
-F=Noise Figure=15dB(Datasheet)
+σ=1093m<sup>2</sup> with reflectivity index of surface type "farm" from the graph in RCS section
 
-k= Boltzmann’s constant
+F=Noise Figure=15dB(Datasheet of AWR1642)
 
-T= temperature in kelvin=333K(60C)
+k= Boltzmann’s constant= 1.380649 x 10<sup>-23</sup> J/K
 
-Tmeas= 4.8ms
+T= temperature in kelvin=333K(60°C)
+
+T<sub>meas</sub>= number of chirps x chirp duration= 16x300μs=4.8ms
