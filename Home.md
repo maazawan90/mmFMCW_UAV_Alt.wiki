@@ -246,4 +246,5 @@ ADC section is the second stage in the receive chain of AWR1642 FMCW radar senso
 
 ![image](https://github.com/maazawan90/mmFMCW_UAV_Alt/assets/18481733/5cca3f02-fd3c-4340-82e5-cfe7d347496e)
 <p align="center"><b>Fig.8 Real vs Complex ADC</p>
-
+Complex ADC architecture can thought of a two parallel converters as shown in Fig.8. The first converter is designed to sample the in phase component, I of incoming IF signal and the other samples the quadrature component, Q having phase difference of 90° with the in phase component. It must be understood here that this complex base band architecture enables amplitude and phase information to be extracted with the use of complex samples of the form, I+jQ.
+These complex samples absolve the requirement of sampling at Nyquist rate and the IF signal can be sampled at a minimum of IF/0.9 samples per second without losing any useful information in terms of frequency components. This correction of 0.9 is recommended by manufacturer in application report title "Programming Chirp Parameters in TI Radar Devices". Detailed discussion on complex base band architecture can be found in white paper titled "Using a complex-baseband architecture in FMCW radar systems" by Texas Instruments. 
