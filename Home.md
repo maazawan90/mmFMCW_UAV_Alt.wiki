@@ -226,11 +226,11 @@ Radar receiver sensitivity is the threshold of a radar system to detect weak sig
 
 Monostatic Radar=> G<sub>t</sub>=G<sub>r</sub>=10.5 dBi(AWR1642BOOST Development Kit)
 
-λ=Wavelength is 3.81mm for a frequency of 78.5GHz, which is the upper limit of the considered range (77-78.5GHz) with a chirp bandwidth of 1.5GHz
+λ=3.81mm, Wavelength for a frequency of 78.5GHz, the upper limit of operating range(77-78.5GHz) with chirp bandwidth of 1.5GHz
 
 σ=1093m<sup>2</sup>, RCS of the farm surface is from the respective graph in the RCS section
 
-F=Noise Figure=15dB(Datasheet of AWR1642)
+F=15dB, Noise Figure of receive chain(Datasheet of AWR1642)
 
 k= Boltzmann’s constant= 1.380649 x 10<sup>-23</sup> J/K
 
