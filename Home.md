@@ -238,4 +238,5 @@ T=333K(60°C), maximum expected value of temperature in kelvin
 
 T<sub>meas</sub>= number of chirps x chirp duration= 16x300μs=4.8ms
 
-The received power and noise power are calculated to be -104.9887 dBm and -135.1871 dBm respectively with an SNR of 30.1984 dB. MATLAB script(Range_Resolution.m) containing all requisite calculations can be found in the code section of repository.
+The received power and noise power are calculated to be -104.9887 dBm and -135.1871 dBm respectively with an SNR of 30.1984 dB. MATLAB script(Range_Resolution.m) containing all requisite calculations can be found in the code section of repository. 
+Texas instruments recommends an SNR value of 15-20dB for accurate target detection on its radar sensors. It is assumed that this recommendation stems from extensive testing performed by their application engineers on their radar sensors for an acceptable limit of PFA(probability of false alarm). The calculations have considered this recommended range a threshold and it was ensured that SNR remains above this limit at all times.
