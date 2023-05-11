@@ -280,3 +280,7 @@ where the real part of the product is I(t), the inphase component and the imagin
 I(t) = 0.5[cos{2π(f<sub>r</sub>-f<sub>c</sub>)t] 
 
 Q(t) = -0.5[sin{2π(f<sub>r</sub>-f<sub>c</sub>)t] 
+
+MATLAB script "Complex_Baseband_Architecture.m" provided in code section, demonstrates the generation of I and Q components in time domain and takes FFT 
+
+of complex numbers of the form I+jQ. The absolute values of these numbers yield magnitude of the frequency components present in the signal. 
