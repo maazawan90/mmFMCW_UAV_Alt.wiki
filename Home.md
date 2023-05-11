@@ -294,8 +294,8 @@ After the FFT processing, the frequency components are placed in respective freq
  
 $$\Delta R = \frac{\Delta f \times c}{2 \times \text{Chirp Slope}} = 16.11 \text{cm}$$
 
-This equation assumes that chirp duration is long enough to achieve the max range required and corresponding chirp bandwidth value can achieve a range resolution of better than 16.11cm. This assumption bridges the two related mathematical interpretations of range resolution and both must augment each other to achieve the desired performance.
+This equation assumes that chirp duration is long enough to achieve the max range required and corresponding chirp bandwidth value can achieve a range resolution of better than 16.11cm. This assumption bridges the two related mathematical interpretations of range resolution and both must augment each other to achieve the desired performance. As already calculated, the range resolution corresponding to a chirp bandwidth of 1.5GHz is 10cm, therefore the assumption is valid. 
  
-Besides, the range resolution also depends on the maximum range of the radar and number of range bins.
+Besides, the range resolution also has a simpler formula as a function of maximum range of the radar and number of range bins. This definition can be better understood after a brief overview on symmetry of FFT.
 
 
