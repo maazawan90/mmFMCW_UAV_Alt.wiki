@@ -246,5 +246,28 @@ ADC section is the second stage in the receive chain of AWR1642 FMCW radar senso
 
 ![image](https://github.com/maazawan90/mmFMCW_UAV_Alt/assets/18481733/5cca3f02-fd3c-4340-82e5-cfe7d347496e)
 <p align="center"><b>Fig.8 Real vs Complex ADC</p>
+The purpose of this comparison is to apprise the developers with an overview of both systems and rationale of choosing one over the other. Fig.8 shows a signal being transmitted over the air and the reflected signal is mixed with the instantaneous LO signal after its time of flight. This time is the round-trip delay between the radar and target object as already explained in previous section. Bear in mind that carrier frequency of received signal will always be lagging the current carrier frequency by a factor of slope of chirp times the time of flight. The difference of these two signals can be extracted using a mixer. The difference between real only and complex base band architecture lies in the process of how this mixing takes place. Let x(t) be received signal and it is being multiplied with instantaneous LO with frequency f<sub>c</sub>, the mathematical expression for the product y(t) of these signals can be given by: 
+
+y(t) = x(t)cos(2πf<sub>c</sub>t)
+
+We can express y(t) in the frequency domain using Fourier transform:
+
+Y(f) = X(f) * 0.5 * [δ(f-f<sub>c</sub>) + δ(f+f<sub>c</sub>)]
+
+where X(f) is the Fourier transform of x(t), and δ(f) is the Dirac delta function.
+
+Notice that Y(f) has two frequency components, one at f<sub>c</sub> and another at -f<sub>c</sub>. If we want to extract the component at fc-fd, where fd is the frequency of the signal we are interested in, we need to filter out the component at fc+fd. This is because a real ADC can only sample the real part of the signal, and therefore cannot distinguish between Y(fc-fd) and Y(fc+fd).
+
+If we try to filter out the component at fc+fd using a low-pass filter, we will also end up filtering out the component at fc-fd, and we won't be able to recover the original signal. This is the problem with using a real ADC for frequency conversion.
+
+On the other hand, if we use a complex baseband architecture, we can multiply x(t) with a complex local oscillator signal ej2πfct, where j is the imaginary unit. The resulting signal will be:
+
+y(t) = x(t)e<sup>j2πf<sub>c</sub>ct</sup>
+
+We can express y(t) in the frequency domain using Fourier transform:
+
+Y(f) = X(f) * δ(f-f<sub>c</sub>)
+
+Notice that Y(f) only has one frequency component at fc-fd, which is the component we are interested in. We can filter out the unwanted frequencies using a low-pass filter and recover the original signal without any loss of information. This is the advantage of using a complex baseband architecture for frequency conversion.
 Complex ADC architecture can thought of a two parallel converters as shown in Fig.8. The first converter is designed to sample the in phase component, I of incoming IF signal and the other samples the quadrature component, Q having phase difference of 90° with the in phase component. It must be understood here that this complex base band architecture enables amplitude and phase information to be extracted with the use of complex samples of the form, I+jQ.
 These complex samples absolve the requirement of sampling at Nyquist rate and the IF signal can be sampled at a minimum of IF/0.9 samples per second without losing any useful information in terms of frequency components. This correction of 0.9 is recommended by manufacturer in application report title "Programming Chirp Parameters in TI Radar Devices". Detailed discussion on complex base band architecture can be found in white paper titled "Using a complex-baseband architecture in FMCW radar systems" by Texas Instruments. 
