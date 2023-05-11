@@ -268,4 +268,15 @@ rx(t).tx(t)=cos(2π*f<sub>r</sub>t).{cos(2πf<sub>c</sub>t)+jsin(2πf<sub>c</sub
 
 rx(t).tx(t) = cos(2πf<sub>r</sub>t).cos(2πf<sub>c</sub>t) + cos(2πf<sub>r</sub>t).jsin(2πf<sub>c</sub>t)
 
-rx(t).tx(t) = 0.5[cos(2π*(f<sub>r</sub>-f<sub>c</sub>)t) + cos(2π*(f<sub>r</sub>+f<sub>c</sub>)t)] + j0.5[sin(2π(f<sub>r</sub>+f<sub>c</sub>)t) - sin(2π*(f<sub>r</sub>-f<sub>c</sub>)t)]
+rx(t).tx(t) = 0.5[cos(2π(f<sub>r</sub>-f<sub>c</sub>)t) + cos(2π(f<sub>r</sub>+f<sub>c</sub>)t)] + j0.5[sin(2π(f<sub>r</sub>+f<sub>c</sub>)t) - sin(2π(f<sub>r</sub>-f<sub>c</sub>)t)]
+
+using trigonometric identities cos(a).cos(b) = 0.5[cos(a+b) + cos(a-b)] and cos(a).sin(b) = 0.5 * [sin(a+b) - sin(a-b)] and eliminating the high
+frequency components due to f<sub>c</sub>+f<sub>r</sub>
+
+rx(t).tx(t)=0.5[cos{2π(f<sub>r</sub>-f<sub>c</sub>)t}-sin{2π(f<sub>r</sub>-f<sub>c</sub>)t}]
+
+where the real part of the product is I(t), the inphase component and the imaginary part, Q(t) is the quadrature component and are expressed as:
+
+I(t) = 0.5[cos{2π(f<sub>r</sub>-f<sub>c</sub>)t] 
+
+Q(t) = -0.5[sin{2π(f<sub>r</sub>-f<sub>c</sub>)t] 
