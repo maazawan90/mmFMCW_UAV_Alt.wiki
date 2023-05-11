@@ -247,6 +247,7 @@ ADC section is the second stage in the receive chain of AWR1642 FMCW radar senso
 ![image](https://github.com/maazawan90/mmFMCW_UAV_Alt/assets/18481733/5cca3f02-fd3c-4340-82e5-cfe7d347496e)
 <p align="center"><b>Fig.8 Real vs Complex ADC</p>
 The purpose of this comparison is to apprise the developers with an overview of both systems and rationale of choosing one over the other. Fig.8 shows a signal being transmitted over the air and the reflected signal is mixed with the instantaneous LO signal after its time of flight. This time is the round-trip delay between the radar and target object as already explained in previous section. Bear in mind that carrier frequency of received signal will always be lagging the current carrier frequency by a factor of slope of chirp times the time of flight. The difference of these two signals can be extracted using a mixer. The difference between real only and complex base band architecture lies in the process of how this mixing takes place. Let rx(t) be received signal and it is being multiplied with instantaneous LO, tx(t) with frequency f<sub>t</sub>, the mathematical expression for the product if(t) of these signals can be given by: 
+
 if(t)=rx(t).tx(t)
 
 For a real baseband architecture, the rx(t).tx(t)=cos(2π*f<sub>r</sub>t).cos(2π*f<sub>t</sub>t)
