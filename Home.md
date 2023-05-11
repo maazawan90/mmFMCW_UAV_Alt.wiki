@@ -259,6 +259,13 @@ By, filtering out the high frequency component, f<sub>r</sub>+f<sub>t</sub>, the
 
 Complex ADC architecture can realised as two parallel converters as shown in Fig.8. The first converter is designed to sample the in phase component, I of incoming IF signal and the other samples the quadrature component, Q having phase difference of 90° with the in phase component. It must be understood here that this complex base band architecture enables amplitude and phase information to be extracted with the use of complex samples of the form, I+jQ.
 These complex samples absolve the requirement of sampling at Nyquist rate and the IF signal can be sampled at a minimum of IF/0.9 samples per second without losing any useful information in terms of frequency components. This correction of 0.9 is recommended by manufacturer in application report title "Programming Chirp Parameters in TI Radar Devices". Detailed discussion on complex base band architecture can be found in white paper titled "Using a complex-baseband architecture in FMCW radar systems" by Texas Instruments. 
+
 Now, tx(t) is a phasor of form e<sup>j2πf<sub>c</sub>t</sup> which is equivalent to sinusoidal expression cos(2πf<sub>c</sub>t)+jsin(2πf<sub>c</sub>t) 
+
 rx(t).tx(t)=cos(2π*f<sub>r</sub>t).e<sup>j2πf<sub>c</sub>t</sup>
+
 rx(t).tx(t)=cos(2π*f<sub>r</sub>t).{cos(2πf<sub>c</sub>t)+jsin(2πf<sub>c</sub>t)}
+
+rx(t).tx(t) = cos(2πf<sub>r</sub>t).cos(2πf<sub>c</sub>t) + cos(2πf<sub>r</sub>t).jsin(2πf<sub>c</sub>t)
+
+rx(t).tx(t) = 0.5[cos(2π*(f<sub>r</sub>-f<sub>c</sub>)t) + cos(2π*(f<sub>r</sub>+f<sub>c</sub>)t)] + j0.5[sin(2π(f<sub>r</sub>+f<sub>c</sub>)t) - sin(2π*(f<sub>r</sub>-f<sub>c</sub>)t)]
