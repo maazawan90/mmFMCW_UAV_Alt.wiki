@@ -293,6 +293,8 @@ $$\Delta f = \frac{F_s}{N} = \frac{5.5 \times 10^6}{1024} = 5.371 \ \text{KHz}$$
 After the FFT processing, the frequency components are placed in respective frequency bins with each bin exhibiting a magnitude of component present inside it. Smaller the value of Δf, better the ability of radar to distinguish between two unique closely spaced frequency components in a signal. This ability directly corresponds to the range resolution since each target object is essentially an IF beat or tone in the frequency domain. The range resolution ΔR is terms of frequency resolution and chirp slope of 5MHz/μs is given by
  
 $$\Delta R = \frac{\Delta f \times c}{2 \times \text{Chirp Slope}} = 16.11 \text{cm}$$
+
+This equation assumes that chirp duration is long enough to achieve the max range required and corresponding chirp bandwidth value can achieve a range resolution of better than 16.11cm. This assumption bridges the two related mathematical interpretations of range resolution and both must augment each other to achieve the desired performance.
  
 Besides, the range resolution also depends on the maximum range of the radar and number of range bins.
 
