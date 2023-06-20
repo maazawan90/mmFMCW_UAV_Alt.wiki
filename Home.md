@@ -206,7 +206,7 @@ where IF<sub>max</sub> is maximum IF bandwidth supported by hardware, c is speed
 
 $$Resolution  = \frac{c}{2 \times B}$$
 
-where c is speed of light and B is bandwidth of chirp and given by:
+where c is speed of light, B is the bandwidth of chirp and given by:
 
 $$B  = \text{Chirp duration}\times \text{Chirp slope}$$
 
