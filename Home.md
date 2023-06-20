@@ -187,7 +187,7 @@ Considering the transmitted signal starts at time t=0, its equation is given by 
 
 The y-intercept of the received signal is not known, we can use the x-intercept to calculate the value of the y-intercept, c₂. 
 
-Putting y₂=0 in the equation yields c₂ = -Sτ.
+Putting y₂=0 for x=τ in the equation yields 0=Sτ+c₂ ⇒ c₂=-Sτ.
 
 Using the value of c₂ to generate the equation of the line, y₂ = Sx + (-Sτ) = Sx - Sτ.
 
