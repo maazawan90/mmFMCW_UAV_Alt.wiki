@@ -94,15 +94,15 @@ RF | Tx | Transmit chain | 02 x transmitter | Programmable number of channels
 RF | Rx | Receive chain | 04 x receivers | Programmable number of channels
 RF | Synthesizer | Bandwidth | 76-81 GHz | Programmable 76-77,77-81 GHz
 RF | Synthesizer | Chirp Slope | upto 50MHz/US | Programmable, direct impact on range resolution
-RF | PA | Power amplifier | 12 dBm | Programmable with 2 dB   steps,     important aspect in radar range equation
-RF | LNA | Low noise amplifier | 36 dB | Programmable with 2 dB steps
-RF | Antenna | Gain | 10.5 dBi |04 x MPA on AWR1642BOOST
+RF | PA | Power amplifier | 12 dBm max | Programmable with 2 dB   steps,     important aspect in radar range equation
+RF | LNA | Low noise amplifier | 36 dB max | Programmable with 2 dB steps
+RF | Antenna | Gain | 10.5 dBi max |04 x MPA on AWR1642BOOST
 RF | Antenna | HPBW-Elevation | 30°  | ------//---------- 
 RF | Antenna | HPBW-Horizontal | 60°  | ------//----------
 RF | IF-Filter | Intermediate Frequency | 5MHz | Direct impact on max RF Range,higher value implies ability to estimate long ranges
-Analog | LP-Filter | Low pass filter | Software Programmable |  
+Analog | LP-Filter | Low pass filter | Software Programmable |  Nil
 Analog | ADC | Sampling rate and type | Complex 6.25MSPS | Complex Baseband architecture
-Digital | MSS | Master sub-system | 200MHz Clock | Controller for Medium Access Control and software flow
+Digital | MSS | Master sub-system | 200MHz Clock | Controller for MAC and data flow
 Digital | DSS | Digital sub-system | 600MHz Clock | C674 DSP for radar signal processing and detection algorithms
 
 </body>
