@@ -44,7 +44,7 @@ A summary of operational requirements is given in the table below:
             <td>Range resolution</td>
             <td>10-30cm</td>
             <td>Mandatory</td>
-            <td>Better than 30cm</td>
+            <td>Better than 30cm at the worst</td>
         </tr>
         <tr>
             <td>Target update Rate</td>
