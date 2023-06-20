@@ -93,7 +93,7 @@ Section | Subsystem | Description | Specification | Remarks
 RF | Tx | Transmit chain | 02 x transmitter | Programmable number of channels
 RF | Rx | Receive chain | 04 x receivers | Programmable number of channels
 RF | Synthesizer | Bandwidth | 76-81 GHz | Programmable 76-77,77-81 GHz
-RF | Synthesizer | Chirp Slope | upto 50MHz/US | Programmable, direct impact on range resolution
+RF | Synthesizer | Chirp Slope | upto 50MHz/µS | Programmable, direct impact on range resolution
 RF | PA | Power amplifier | 12 dBm max | Programmable with 2 dB   steps,     important aspect in radar range equation
 RF | LNA | Low noise amplifier | 36 dB max | Programmable with 2 dB steps
 RF | Antenna | Gain | 10.5 dBi max |04 x MPA on AWR1642BOOST
