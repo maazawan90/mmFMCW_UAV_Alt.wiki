@@ -228,7 +228,7 @@ G<sub>t</sub>=G<sub>r</sub>=10.5dBi for a monostatic radar(AWR1642BOOST Developm
 
 λ=3.81mm, Wavelength for a frequency of 78.5GHz, the upper limit of operating range(77-78.5GHz) with chirp bandwidth of 1.5GHz
 
-σ=1093m<sup>2</sup>, RCS of the farm surface is from the respective graph in the RCS section
+σ=1093m<sup>2</sup>, RCS of the farm surface from the respective graph in RCS section
 
 F=15dB, Noise Figure of receive chain(Datasheet of AWR1642)
 
@@ -239,10 +239,10 @@ T=333K(60°C), maximum expected value of temperature in kelvin
 T<sub>meas</sub>= number of chirps x chirp duration= 16x300μs=4.8ms
 
 The received power and noise power are calculated to be -104.9887 dBm and -135.1871 dBm respectively with an SNR of 30.1984 dB. MATLAB script(Range_Resolution.m) containing all requisite calculations can be found in the code section of repository. 
-Texas instruments recommends an SNR value of 15-20dB for accurate target detection on its radar sensors. It is assumed that this recommendation stems from extensive testing performed by their application engineers on their radar sensors for an acceptable limit of PFA(probability of false alarm). Radar range calculations were performed with this threshold in consideration and it was ensured that SNR remains above this limit at all times.
+Texas instruments recommends an SNR value of 15-20dB for accurate target detection using its radar sensors. It is assumed that this recommendation stems from extensive testing performed by their application engineers on their radar sensors for an acceptable limit of PFA(probability of false alarm). Radar range calculations were performed with this threshold in consideration and it was ensured that SNR remains above this limit at all times.
 
 ## ADC Sampling and Data Acquisition 
-ADC section is the second stage in the receive chain of AWR1642 FMCW radar sensor. The IF signal in time domain is a combination of beat frequencies with each corresponding to a unique object separated by distance of more than range resolution which in this case is 10cm.This IF signal through a mixer is   shifted to a lower frequency range that can be more easily processed. This IF is digitised at a software defined sampling rate and samples are stored in level 3 RAM for further signal processing. Digital signal processing section will entail detailed discussion on how these samples are stored in ram, transferred to level 2 RAM for FFT and subsequent object detection algorithms. This section is focused on the complex ADC architecture,its comparison with real ADC followed by its inherent benefits and application in this use case. 
+ADC section is the second stage in the receive chain of AWR1642 FMCW radar sensor. The IF signal in time domain is a combination of beat frequencies with each corresponding to a unique object separated by distance of more than range resolution which in this case is 10cm. This IF signal through a mixer is   shifted to a lower frequency range that can be more easily processed. It is digitised at a software defined sampling rate and samples are stored in L3 RAM for further signal processing. Digital signal processing section covers detailed discussion on how these samples are stored in ram, transferred to L2 RAM for FFT and subsequent object detection algorithms. This section is focused on the complex ADC architecture, its comparison with real ADC followed by its inherent benefits and application use case. 
 
 ![image](https://github.com/maazawan90/mmFMCW_UAV_Alt/assets/18481733/5cca3f02-fd3c-4340-82e5-cfe7d347496e)
 <p align="center"><b>Fig.8 Real vs Complex ADC</p>
