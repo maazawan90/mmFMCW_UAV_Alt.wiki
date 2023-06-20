@@ -193,7 +193,7 @@ Using the value of c₂ to generate the equation of the line, y₂ = Sx + (-Sτ)
 
 The difference in equations is now given by: y₁-y₂ -  = (Sx)-(Sx - Sτ) =Sτ.
 
-This constant value of IF = Sτ is a function of the slope of the chirp and the round time delay τ. How this IF signal is sampled in analogue and digital sections shall be covered with appropriate detail in subsequent sections.
+This constant value of IF = Sτ is a function of the slope of the chirp and the round time delay τ. How this IF signal is sampled in ADC section shall be covered with appropriate detail in subsequent sections.
 
 ## Range and Range Resolution
 Now that the basic working principle has been illustrated along with need for understanding the FMCW parameters and their correlation with operational requirements, it is imperative that these parameters may be finalised for specific use case. The operational requirements as already elaborated will derive the values of these parameters within the limitations of the device AWR1642. 
